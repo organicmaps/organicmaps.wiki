@@ -1,6 +1,6 @@
 # Google Summer of Code 2022 Ideas
 
-Please find below the preliminary list of ideas we would like to explore during this season of Google Summer of Code. The list is not comprehensive. Please feel free to suggest any new ideas and features. GitHub issues with ["Enhancement" label](https://github.com/organicmaps/organicmaps/issues?q=is%3Aopen+is%3Aissue+label%3AEnhancement) can be the good starting point for inspiration. Organic Maps [community](https://github.com/organicmaps/organicmaps#feedback) is always welcome to discuss new ideas.
+Please find below the preliminary list of ideas we would like to explore during this season of Google Summer of Code. The list is not comprehensive. Please feel free to suggest any new ideas and features. GitHub issues with ["Enhancement" label](https://github.com/organicmaps/organicmaps/issues?q=is%3Aopen+is%3Aissue+label%3AEnhancement) can be used for inspiration. Please join [the community](https://github.com/organicmaps/organicmaps#feedback) to ask questions and discuss ideas.
 
 ## Android Auto
 
@@ -9,6 +9,7 @@ Android Auto is a system that integrates an Android phone into a car entertainme
 **The definition of done:**
 
 - Users can use Organic Maps in Android Auto mode in car for navigation.
+
 **Size**: hard
 
 **Required skills**: Java (Android)
@@ -21,12 +22,11 @@ Android Auto is a system that integrates an Android phone into a car entertainme
 - https://github.com/organicmaps/organicmaps/issues/679
 - https://support.google.com/androidauto/answer/6348019?hl=en
 
-
 ## The Track Recorder for Android
 
 The ability to records tracks is the one of most asked features from our community. Previous versions of the app had a background track recorder activated in the Settings menu. This recorder has stopped to work on Android 8+ due to new background restrictions introduced in the system. This project is about creating a new, full-featured track recorder that can work in the background and save tracks to Bookmarks.
 
-** The definition of done:**
+**The definition of done:**
 
 - A user can start and stop the recording of current geo-position.
 - A track is recorded in the background even when if phone is locked.
@@ -85,11 +85,12 @@ A user can choose from up to 5 alternative routes during planning the trip
 
 ## Public Transport Support
 
-The app does not have full support for public transport. Only subway layer is supported in most cities. You can turn on the experimental feature of GTFS public transport and use it inside the Organic Maps app. It includes all transit types definded by GTFS specification: bus, train, ferry, aerial lifts of different kinds, trolleybus and much more. This project is about getting a general-available version of the app with support of all GTFS public transport types.
+Currently, the app only supports subway in major cities. You can turn on the experimental feature of GTFS public transport and use it inside the Organic Maps app. It includes all transit types defined by [GTFS](https://developers.google.com/transit/gtfs/reference) specification: bus, train, ferry, aerial lifts of different kinds, trolleybus and much more. This project is about getting a general-available version of the app with the support of all GTFS public transport types.
 
 **The definition of done:**
 
-- All kinds of public transport (bus, train, ferry, aerial lifts, etc.) is available at least in one area.
+- New kinds of public transport (bus, train, ferry, aerial lifts, etc.) are available at least in region.
+
 - The public database for that city is constantly updated in an automated manner by using a script.
 
 **Size:** hard
