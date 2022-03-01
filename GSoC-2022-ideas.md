@@ -88,7 +88,7 @@ Organic Maps has turn-by-turn walking, cycling, and car navigation with voice gu
 
 ## Public Transport Support
 
-Currently, the app only supports subways in major cities. You can turn on the experimental feature of GTFS public transport and use it inside the Organic Maps app. It includes all transit types defined by [GTFS](https://developers.google.com/transit/gtfs/reference) specification: bus, train, ferry, aerial lifts of different kinds, trolleybus, and much more. This project is about getting a general-available version of the app with the support of all GTFS public transport types.
+Currently, the app only supports subways in major cities. You can finish implementing the experimental feature of GTFS public transport and use it inside the Organic Maps app. It includes all transit types defined by [GTFS](https://developers.google.com/transit/gtfs/reference) specification: bus, train, ferry, aerial lifts of different kinds, trolleybus, and much more. This project is about getting a general-available version of the app with the support of all GTFS public transport types.
 
 **The definition of done:**
 
