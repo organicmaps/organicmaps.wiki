@@ -2,6 +2,8 @@
 
 Please find below the preliminary list of ideas we would like to explore during this season of Google Summer of Code. The list is not comprehensive. Please feel free to suggest any new ideas and features. GitHub issues with ["Enhancement" label](https://github.com/organicmaps/organicmaps/issues?q=is%3Aopen+is%3Aissue+label%3AEnhancement) can be used for inspiration. Please join [the community](https://github.com/organicmaps/organicmaps#feedback) to ask questions and discuss ideas.
 
+You can apply to the program [here](https://summerofcode.withgoogle.com/programs/2022/organizations/organic-maps).
+
 ## Android Auto support
 
 Android Auto is a system that integrates an Android device into a car entertainment system. The project is about adding Android Auto support for the Organic Maps app. At the moment, only CarPlay for iOS is supported.
