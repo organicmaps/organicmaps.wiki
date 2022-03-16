@@ -112,6 +112,34 @@ Currently, the app only supports subways in major cities. You can finish impleme
 - https://github.com/organicmaps/organicmaps/issues/790
 - https://github.com/organicmaps/organicmaps/issues/837
 
+## 3D terrain and hillshades support in the core
+
+Currently, isolines are stored as linear features. It limits their usage and takes a lot of disk space. A function to get an altitude at any point should be implemented, then it would be possible to draw a beautiful 3D terrain with hillshades, to generate dynamic isolines when necessary, and to generate an elevation profile for any route in the World.
+
+One of the possible implementations is to store a [surface triangulation](https://en.wikipedia.org/wiki/Surface_triangulation) in mwm map files in a compact format. It can be created from [SRTM](https://en.wikipedia.org/wiki/Shuttle_Radar_Topography_Mission) and other open elevation data (we already have it downloaded).
+
+**The definition of done:**
+
+- Existing SRTM and ASTER elevation data should be updated and merged with elevation from OpenStreetMap
+- Elevation data is stored in a compact format, compared in size or less than the current isolines data.
+- The new format is embedded inside mwm files instead of the isolines section
+- It is possible to instantly get an altitude at almost any lat,lon in the World
+- Ideally, an updated dynamic isolines generation/displaying is also implemented
+- Ideally, a hillshades algorithm is also implemented
+
+**Estimate:** hard, 350 hours
+
+**Required skills:** C++
+
+**Mentors:** [@vng](https://github.com/vng/), [@biodranik](https://github.com/biodranik/)
+
+**References:**
+
+- https://en.wikipedia.org/wiki/Surface_triangulation
+- https://www.researchgate.net/figure/Example-of-satellite-DTM-SRTM-with-triangulation-network_fig3_306291869
+- https://www2.jpl.nasa.gov/srtm/
+- https://wiki.openstreetmap.org/wiki/Hillshading
+
 ## Other Ideas
 
 Please check [GitHub Issues with "Enhancement" label](https://github.com/organicmaps/organicmaps/issues?q=is%3Aopen+is%3Aissue+label%3AEnhancement).
