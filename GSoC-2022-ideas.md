@@ -26,13 +26,13 @@ Android Auto is a system that integrates an Android device into a car entertainm
 
 ## The Track Recorder for Android
 
-The ability to records tracks is the one of most asked features from our community. Previous versions of the app had a background track recorder activated in the Settings menu. This recorder has stopped working on Android 8+ due to new background restrictions introduced in the system. This project is about creating a new, full-featured track recorder that can work in the background and save recorded tracks to Bookmarks.
+The ability to record tracks is one of the most asked features from our community. Previous versions of the app had a background track recorder activated in the Settings menu. This recorder has stopped working on Android 8+ due to new background restrictions introduced in the system. This project is about creating a new, full-featured track recorder that can work in the background and save recorded tracks to Bookmarks.
 
 **The definition of done:**
 
 - A user can start and stop the recording of his movements.
 - A track is recorded in the background even when a device is locked.
-- A user can see that the track is recording, and can always pause/resume/stop it.
+- A user can see that the track is recorded, and can always pause/resume/stop it.
 - The battery is not drained quickly, so users can finish their journey.
 - A recorded track is displayed on the map and added to the bookmarks.
 
@@ -106,7 +106,7 @@ Currently, the app only supports subways in major cities. You can finish impleme
 
 **References:**
 
-- https://github.com/organicmaps/organicmaps/blob/master/docs/EXPERIMENTAL_PUBLIC_TRANSPORT_SUPPORT.md
+-  https://github.com/organicmaps/organicmaps/blob/master/docs/EXPERIMENTAL_PUBLIC_TRANSPORT_SUPPORT.md
 - https://developers.google.com/transit/gtfs
 - https://cdn.organicmaps.app/subway/index.html
 - https://github.com/organicmaps/organicmaps/issues/790
@@ -114,7 +114,7 @@ Currently, the app only supports subways in major cities. You can finish impleme
 
 ## 3D terrain and hillshades support in the core
 
-Currently, isolines are stored as linear features. It limits their usage and takes a lot of disk space. A function to get an altitude at any point should be implemented, then it would be possible to draw a beautiful 3D terrain with hillshades, to generate dynamic isolines when necessary, and to generate an elevation profile for any route in the World.
+Currently, isolines are stored as linear features. It limits their usage and takes a lot of disk space. A function to get an altitude at any point should be implemented, then it would be possible to draw a beautiful 3D terrain with hillshades, generate dynamic isolines when necessary, and generate an elevation profile for any route in the World.
 
 One of the possible implementations is to store a [surface triangulation](https://en.wikipedia.org/wiki/Surface_triangulation) in mwm map files in a compact format. It can be created from [SRTM](https://en.wikipedia.org/wiki/Shuttle_Radar_Topography_Mission) and other open elevation data (we already have it downloaded).
 
@@ -139,6 +139,33 @@ One of the possible implementations is to store a [surface triangulation](https:
 - https://www.researchgate.net/figure/Example-of-satellite-DTM-SRTM-with-triangulation-network_fig3_306291869
 - https://www2.jpl.nasa.gov/srtm/
 - https://wiki.openstreetmap.org/wiki/Hillshading
+
+## Support for navigation and routing along waterways (rivers, lakes, seas)
+
+According to publicly available information, there are more than 2 million kilometers of waterways. Seas, rivers, and lakes are used by kayakers, fishermen, and locals.
+Before a trip, especially a multi-day trip, it is important to plan a route, taking into account stops for rest and meals, overnight stays, refilling drinking water, refueling a motorboat, etc.
+
+We suggest adding the ability to build routes and navigate waterways to the app. There is already a routing engine implemented in Organic Maps. It should be extended or carefully rewritten to support navigation over waterways.
+
+**The definition of done:**
+
+- It is possible to build a route on the water by setting start, end, and optional intermediate points
+- It is possible to navigate on the water and see the current position and the remaining time/distance
+
+Note: A production-ready UI requires Android and/or iOS development skills. It is possible to implement only the core features in C++ and leave all app/UI integration for other contributors.
+
+**Estimate:** hard, 350 hours
+
+**Required skills:** C++
+
+**Optional skills:** Android, iOS
+
+**Mentors:** [@vng](https://github.com/vng/), [@biodranik](https://github.com/biodranik/)
+
+**References:**
+
+- https://github.com/organicmaps/organicmaps/discussions/664
+- https://wiki.openstreetmap.org/wiki/OpenSeaMap
 
 ## Other Ideas
 
