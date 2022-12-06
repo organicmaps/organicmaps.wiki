@@ -32,7 +32,7 @@
 
 ## Health
 
-<img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/clear/style-clear/symbols/hospital-m.svg" width="50"/> <img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/clear/style-clear/symbols/pharmacy-m.svg" width="50"/> <img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/clear/style-clear/symbols/veterinary-m.svg" width="50"/> <img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/clear/style-clear/symbols/physiotherapist-m.svg" width="50"/> <img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/clear/style-clear/symbols/dentist-m.svg" width="50"/>
+<img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/clear/style-clear/symbols/hospital-m.svg" width="50" title="amenity=hospital &#10;building=hospital &#10;amenity=clinic &#10;amenity=doctors &#10;healthcare=laboratory"/> <img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/clear/style-clear/symbols/pharmacy-m.svg" width="50" title="amenity=pharmacy"/> <img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/clear/style-clear/symbols/veterinary-m.svg" width="50" title="amenity=veterinary"/> <img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/clear/style-clear/symbols/physiotherapist-m.svg" width="50" title="healthcare=physiotherapist"/> <img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/clear/style-clear/symbols/dentist-m.svg" width="50" title="amenity=dentist"/>
 
 ## Education 
 
