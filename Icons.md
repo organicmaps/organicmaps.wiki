@@ -4,7 +4,7 @@
 
 ## Food & drinks
 
-<img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/clear/style-clear/symbols/bar-m.svg" width="50"/> <img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/clear/style-clear/symbols/beer-m.svg" width="50"/> <img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/clear/style-clear/symbols/cafe-m.svg" width="50"/> <img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/clear/style-clear/symbols/fastfood-m.svg" width="50"/> <img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/clear/style-clear/symbols/restaurant-m.svg" width="50"/>
+<img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/clear/style-clear/symbols/bar-m.svg" width="50" title="amenity=nightclub"/> <img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/clear/style-clear/symbols/beer-m.svg" width="50" title="amenity=bar &#10;amenity=pub &#10;amenity=biergarten"/> <img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/clear/style-clear/symbols/cafe-m.svg" width="50" title="amenity=cafe"/> <img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/clear/style-clear/symbols/fastfood-m.svg" width="50" title="amenity=fast_food &#10;amenity=food_court"/> <img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/clear/style-clear/symbols/restaurant-m.svg" width="50" title="amenity=restaurant"/>
 
 ## Transport
 
