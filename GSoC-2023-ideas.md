@@ -1,0 +1,152 @@
+# Google Summer of Code 2023 Ideas
+
+Please find below the preliminary list of ideas we would like to explore during this season of Google Summer of Code 2023. The list is not comprehensive. Please feel free to suggest any new ideas and features. GitHub issues with ["Enhancement" label](https://github.com/organicmaps/organicmaps/issues?q=is%3Aopen+is%3Aissue+label%3AEnhancement) can be used for inspiration. Please join [the community](https://github.com/organicmaps/organicmaps#feedback) to ask questions and discuss ideas.
+
+You can apply to the program [here](https://summerofcode.withgoogle.com/programs/2023/organizations/organic-maps).
+
+## Wikipedia Parser Revamp
+
+Organic Maps can display Wikipedia articles for popular places offline, without an active Internet connection. This feature is especially useful for users who may not have access to the internet while they are traveling or exploring new areas. 
+
+Current “quick-and-dirty” implementation crawls Wikipedia webpages from directly from Wikipedia.org web-site. Crawling webpages can be slow and time-consuming, especially if a large amount of data is needed to be retrieved. Wikipedia's servers also often ban our crawling robot because it creates a strain on their servers.
+
+This project aims to rework the Wikipedia implementation to download a dump of all Wiki articles for the given languages and extract summaries from the dump directly from Wikipedia dumps.
+
+**Estimation:** medium, 175 hours
+
+**Required skills**: Rust (preferred) / Python / JavaScript /  GoLang
+
+**Mentors**: [@biodranik](https://github.com/biodranik/)
+
+**References:**
+
+- https://github.com/organicmaps/organicmaps/issues/3478
+
+## The Track Recorder for Android
+
+The ability to record tracks is one of the most asked features from our community. Previous versions of the app had a background track recorder activated in the Settings menu. This recorder has stopped working on Android 8+ due to new background restrictions introduced in the system. This project is about creating a new, full-featured track recorder that can work in the background and save recorded tracks to Bookmarks.
+
+**The definition of done:**
+
+- A user can start and stop the recording of his movements.
+- A track is recorded in the background even when a device is locked.
+- A user can see that the track is recorded, and can always pause/resume/stop it.
+- The battery is not drained quickly, so users can finish their journey.
+- A recorded track is displayed on the map and added to the bookmarks.
+
+**Estimate:** medium, 175 hours
+
+**Required skills:** a bit of C++ for the core part, Java (Android) and Swift/Objective C (iOS) for the UI part
+
+**Mentors:** [@rtsisyk](https://github.com/rtsisyk/)
+
+**References:**
+
+- https://github.com/organicmaps/organicmaps/issues/2147
+- https://github.com/organicmaps/organicmaps/issues/613
+
+## GPX and GeoJSON Format Support
+
+Organic Maps already has good interoperability with KML/KMZ formats. Users can export their bookmarks to use in other applications. Bookmarks and tracks created by other applications, such as Google Maps, can be imported into Organic Maps as well. 
+
+This project aims to add support for two other popular formats, GPX and GeoJSON. GPX is widely used by GPS trackers and the track recording software on Android/iOS. GeoJSON has been widely adopted by modern tools and platforms, such as uMap, which is a popular online companion for Organic Maps.
+
+**The definition of done:**
+
+- Users can import and export bookmarks and tracks in GPX and GeoJSON format
+- Imported bookmarks and tracks are properly displayed on the map and in the Bookmarks dialog
+
+**Estimation:** medium, 175 hours
+
+**Required skills:** C++
+
+**Mentors:** [@vng](https://github.com/vng/), [@biodranik](https://github.com/biodranik/)
+
+**References:**
+
+- https://en.wikipedia.org/wiki/Keyhole_Markup_Language
+- https://en.wikipedia.org/wiki/GPS_Exchange_Format
+- https://en.wikipedia.org/wiki/GeoJSON
+- https://github.com/organicmaps/organicmaps/issues/624
+- https://github.com/organicmaps/organicmaps/issues/4403
+
+## Geo Links Unshortener
+
+ Organic Maps can open location links made by other applications and services, like Google and Apple Maps. However, the recent changes in third-party applications have affected the format, structure, and semantics of such short links. Almost all applications now create short links that require Internet access to remote services to “unshorten” then. Returned location information is often obfuscated, making it difficult for Organic Maps to open and use them.
+ 
+The project aims to implement a web-service that will “unshorten” locations URIs from proprietary formats into a geo: format that is supported by almost all apps. This web-service should support popular map providers such as Google Maps, OpenStreetMap, Baidu Map, QQ Map, Nokia HERE, Yandex Maps, 2GIS, and others. This work should improve compatibility and interoperability between different mapping applications, making it easier for users to open and use short links in Organic Maps, and other mapping applications that support the geo: format.
+
+**The definition of done:**
+
+- Organic Maps can open all actual formats of Google Maps,   OpenStreetMap, Baidu Map, QQ Map, Nokia HERE, Yandex Maps and 2GIS short links.
+
+**Estimation:** medium, 175 hours
+
+**Required skills**: JavaScript (NodeJS)
+
+**Mentors**: [@biodranik](https://github.com/biodranik/), [@rtsisyk](https://github.com/rtsisyk/)
+
+**References:**
+
+- https://github.com/organicmaps/organicmaps/issues/475
+- https://github.com/organicmaps/organicmaps/issues/457
+- https://github.com/organicmaps/organicmaps/issues/320
+
+## Android Auto Support (Phase 2)
+
+Android Auto is a platform developed by Google that allows drivers to access apps, music, and other features of their Android smartphone on their car's dashboard screen. It integrates the smartphone into the car's entertainment system, allowing for a safe and convenient driving experience. 
+
+ The initial research on Android Auto in Organic Maps was done as part of the [GSoC 2022 program](https://github.com/organicmaps/organicmaps/pull/2994), followed by [contributions](https://github.com/organicmaps/organicmaps/pull/3806) from the community. This phase of the project aims to deliver a production-ready quality version of Android Auto support for Organic Maps.
+
+**The definition of done:**
+
+- Android Auto feature is fully integrated and available to all users of Organic Maps for Android.
+
+**Estimate**: hard, 350 hours
+
+**Required skills**: Java (Android)
+
+**Mentors**: [@rtsisyk](https://github.com/rtsisyk/)
+
+**References:**
+
+- https://www.android.com/auto/
+- https://support.google.com/androidauto/answer/6348019?hl=en
+
+**Previous work:**
+
+- https://github.com/organicmaps/organicmaps/pull/2994
+- https://github.com/organicmaps/organicmaps/pull/3806
+- https://github.com/organicmaps/organicmaps/tree/aa
+
+## Waterways Navigation and Routing (rivers, lakes, seas)
+
+According to publicly available information, there are more than 2 million kilometers of waterways. Seas, rivers, and lakes are used by kayakers, fishermen, and locals.
+Before a trip, especially a multi-day trip, it is important to plan a route, taking into account stops for rest and meals, overnight stays, refilling drinking water, refueling a motorboat, etc.
+
+We suggest adding the ability to build routes and navigate waterways to the app. There is already a routing engine implemented in Organic Maps. It should be extended or carefully rewritten to support navigation over waterways.
+
+**The definition of done:**
+
+- It is possible to build a route on the water by setting start, end, and optional intermediate points
+- It is possible to navigate on the water and see the current position and the remaining time/distance
+
+Note: A production-ready UI requires Android and/or iOS development skills. It is possible to implement only the core features in C++ and leave all app/UI integration for other contributors.
+
+**Estimate:** hard, 350 hours
+
+**Required skills:** C++
+
+**Optional skills:** Android, iOS
+
+**Mentors:** [@vng](https://github.com/vng/)
+
+**References:**
+
+- https://github.com/organicmaps/organicmaps/discussions/664
+- https://wiki.openstreetmap.org/wiki/OpenSeaMap
+
+## Other Ideas
+
+Please check [GitHub Issues with "Enhancement" label](https://github.com/organicmaps/organicmaps/issues?q=is%3Aopen+is%3Aissue+label%3AEnhancement).
+
