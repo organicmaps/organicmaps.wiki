@@ -22,6 +22,30 @@ This project aims to rework the Wikipedia implementation to download a dump of a
 
 - https://github.com/organicmaps/organicmaps/issues/3478
 
+
+## Consolidate and normalize Planet's elevation data
+
+This task is a pre-requisite to the refactoring of the elevation data in Organic Maps that will allow moving forward with the 3D terrain model. Detailed elevation data is required to implement hillshades and better-quality isolines for hiking and cycling.
+
+There are many sources of elevation data of different quality: SRTM (that is used now in OM), some countries have published their data, and there are also many points and tracks with precise elevation from GPS in OpenStreetMap.org and in other sources. 
+
+This project aims to consolidate and normalize the elevation data, to create a quality and detailed enough base for the next steps. The expected results are: 
+- Appropriately chosen base/normalized format for the data with fast read access
+- A number of scripts/tools/binaries to extract and normalize elevation data from different sources (see references below)
+- Appropriate documentation
+
+**Estimation:** medium, 175 hours
+
+**Required skills**: Large data processing
+
+**Mentors**: [@biodranik](https://github.com/biodranik/), [@vng](https://github.com/vng/)
+
+**References:**
+
+- https://github.com/tilezen/joerd/blob/master/docs/data-sources.md
+- https://www.usgs.gov/centers/eros/science/usgs-eros-archive-digital-elevation-shuttle-radar-topography-mission-srtm-1
+
+
 ## The Track Recorder for Android
 
 The ability to record tracks is one of the most asked features from our community. Previous versions of the app had a background track recorder activated in the Settings menu. This recorder has stopped working on Android 8+ due to new background restrictions introduced in the system. This project is about creating a new, full-featured track recorder that can work in the background and save recorded tracks to Bookmarks.
