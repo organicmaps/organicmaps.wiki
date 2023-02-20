@@ -46,6 +46,40 @@ This project aims to consolidate and normalize the elevation data, to create a q
 - https://www.usgs.gov/centers/eros/science/usgs-eros-archive-digital-elevation-shuttle-radar-topography-mission-srtm-1
 
 
+## Satellite imagery support (1) - Prepare imagery data
+
+There are many sources of satellite imagery data of different quality with different licenses. This task is about researching these sources, documenting them, creating necessary tools/toolchains to get/update the data, and normalizing/preparing the data to be served to our worldwide users.
+
+**Estimation:** medium, 175 hours
+
+**Required skills**: Large data processing
+
+**Mentors**: [@biodranik](https://github.com/biodranik/)
+
+**References:**
+
+- https://www.esri.com/en-us/arcgis/products/imagery-remote-sensing/capabilities/content
+- https://gisgeography.com/free-satellite-imagery-data-list/
+- https://eos.com/blog/free-satellite-imagery-sources/
+
+
+## Satellite imagery support (2) - Render satellite imagery layer
+
+This task is about downloading, caching, and rendering existing satellite imagery tiles in Organic Maps iOS/Android application. As a result, a user can optionally enable or disable the satellite imagery layer in Organic Maps while seeing other map objects on top of it.
+
+**Estimation:** large, 350 hours
+
+**Required skills**: C++, ideally also some OpenGL/Metal/Vulkan and networking experience
+
+**Mentors**: [@biodranik](https://github.com/biodranik/) [@vng](https://github.com/vng/)
+
+**References:**
+
+- https://www.esri.com/en-us/arcgis/products/imagery-remote-sensing/capabilities/content
+- https://gisgeography.com/free-satellite-imagery-data-list/
+- https://eos.com/blog/free-satellite-imagery-sources/
+
+
 ## The Track Recorder for Android
 
 The ability to record tracks is one of the most asked features from our community. Previous versions of the app had a background track recorder activated in the Settings menu. This recorder has stopped working on Android 8+ due to new background restrictions introduced in the system. This project is about creating a new, full-featured track recorder that can work in the background and save recorded tracks to Bookmarks.
