@@ -4,6 +4,8 @@ Please find below the preliminary list of ideas we would like to explore during 
 
 You can apply to the program [here](https://summerofcode.withgoogle.com/programs/2023/organizations/organic-maps).
 
+Please check all [documentation](https://github.com/organicmaps/organicmaps/tree/master/docs) and try to fix some [Good first issues](https://github.com/organicmaps/organicmaps/issues?q=is%3Aissue+is%3Aopen+label%3A%22Good+first+issue%22) to get the project feeling before applying to GSoC. We are looking for motivated developers who can get complex but interesting tasks done.
+
 ## Wikipedia Parser Revamp
 
 Organic Maps can display Wikipedia articles for popular places offline, without an active Internet connection. This feature is especially useful for users who may not have access to the internet while they are traveling or exploring new areas. 
