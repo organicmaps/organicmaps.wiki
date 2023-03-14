@@ -129,6 +129,7 @@ This project aims to add support for two other popular formats, GPX and GeoJSON.
 - https://en.wikipedia.org/wiki/GeoJSON
 - https://github.com/organicmaps/organicmaps/issues/624
 - https://github.com/organicmaps/organicmaps/issues/4403
+- https://github.com/organicmaps/organicmaps/pull/4067
 
 ## Geo Links Unshortener
 
