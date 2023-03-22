@@ -6,11 +6,20 @@ You can apply to the program [here](https://summerofcode.withgoogle.com/programs
 
 Please check all [documentation](https://github.com/organicmaps/organicmaps/tree/master/docs) and try to fix some [Good first issues](https://github.com/organicmaps/organicmaps/issues?q=is%3Aissue+is%3Aopen+label%3A%22Good+first+issue%22) to get the project feeling before applying to GSoC. We are looking for motivated developers who can get complex but interesting tasks done.
 
+## Proposals
+
+- We expect students to deeply understand the task and all related issues.
+- We're a small team working on Organic Maps in our free time. We expect that you can work and do your own research independently, and we are ready to provide help and feedback on any uncertainties or discovered issues. 
+- Your proposal should have as much information about you, as possible. Please send us your CV, link to your LinkedIn, or other portfolios.
+- The proposal should show us that you understood the task correctly, and estimated/mentioned all related subtasks and issues.
+- Two out of three students did not finish their tasks last year. We favor those who can get things done.
+- Any contributions outside of the GSoC scope are welcome. We plan to grow and build the best maps in the world. And we rely on you, on our community to reach this goal.
+
 ## Wikipedia Parser Revamp
 
 Organic Maps can display Wikipedia articles for popular places offline, without an active Internet connection. This feature is especially useful for users who may not have access to the internet while they are traveling or exploring new areas. 
 
-Current “quick-and-dirty” implementation crawls Wikipedia webpages from directly from Wikipedia.org web-site. Crawling webpages can be slow and time-consuming, especially if a large amount of data is needed to be retrieved. Wikipedia's servers also often ban our crawling robot because it creates a strain on their servers.
+The current “quick-and-dirty” implementation crawls Wikipedia webpages directly from the Wikipedia.org website. Crawling webpages can be slow and time-consuming, especially if a large amount of data is needed to be retrieved. Wikipedia's servers also often ban our crawling robot because it creates a strain on their servers.
 
 This project aims to rework the Wikipedia implementation to download a dump of all Wiki articles for the given languages and extract summaries from the dump directly from Wikipedia dumps.
 
@@ -32,7 +41,7 @@ This task is a pre-requisite to the refactoring of the elevation data in Organic
 There are many sources of elevation data of different quality: SRTM (that is used now in OM), some countries have published their data, and there are also many points and tracks with precise elevation from GPS in OpenStreetMap.org and in other sources. 
 
 This project aims to consolidate and normalize the elevation data, to create a quality and detailed enough base for the next steps. The expected results are: 
-- Appropriately chosen base/normalized format for the data with fast read access
+- Appropriately chosen base/normalized format for the data with fast-read access
 - A number of scripts/tools/binaries to extract and normalize elevation data from different sources (see references below)
 - Appropriate documentation
 
@@ -84,7 +93,7 @@ This task is about downloading, caching, and rendering existing satellite imager
 
 ## The Track Recorder for Android
 
-The ability to record tracks is one of the most asked features from our community. Previous versions of the app had a background track recorder activated in the Settings menu. This recorder has stopped working on Android 8+ due to new background restrictions introduced in the system. This project is about creating a new, full-featured track recorder that can work in the background and save recorded tracks to Bookmarks.
+The ability to record tracks is one of the most asked features of our community. Previous versions of the app had a background track recorder activated in the Settings menu. This recorder has stopped working on Android 8+ due to new background restrictions introduced in the system. This project is about creating a new, full-featured track recorder that can work in the background and save recorded tracks to Bookmarks.
 
 **The definition of done:**
 
@@ -96,7 +105,7 @@ The ability to record tracks is one of the most asked features from our communit
 
 **Estimate:** medium, 175 hours
 
-**Required skills:** a bit of C++ for the core part, Java (Android) and Swift/Objective C (iOS) for the UI part
+**Required Skills:** a bit of C++ for the core part, Java (Android) and Swift/Objective C (iOS) for the UI part
 
 **Mentors:** [@rtsisyk](https://github.com/rtsisyk/)
 
@@ -109,7 +118,7 @@ The ability to record tracks is one of the most asked features from our communit
 
 Organic Maps already has good interoperability with KML/KMZ formats. Users can export their bookmarks to use in other applications. Bookmarks and tracks created by other applications, such as Google Maps, can be imported into Organic Maps as well. 
 
-This project aims to add support for two other popular formats, GPX and GeoJSON. GPX is widely used by GPS trackers and the track recording software on Android/iOS. GeoJSON has been widely adopted by modern tools and platforms, such as uMap, which is a popular online companion for Organic Maps.
+This project aims to add support for two other popular formats, GPX and GeoJSON. GPX is widely used by GPS trackers and track recording software on Android/iOS. GeoJSON has been widely adopted by modern tools and platforms, such as uMap, which is a popular online companion for Organic Maps.
 
 **The definition of done:**
 
@@ -118,7 +127,7 @@ This project aims to add support for two other popular formats, GPX and GeoJSON.
 
 **Estimation:** medium, 175 hours
 
-**Required skills:** C++
+**Required Skills:** C++
 
 **Mentors:** [@vng](https://github.com/vng/), [@biodranik](https://github.com/biodranik/)
 
@@ -133,13 +142,13 @@ This project aims to add support for two other popular formats, GPX and GeoJSON.
 
 ## Geo Links Unshortener
 
- Organic Maps can open location links made by other applications and services, like Google and Apple Maps. However, the recent changes in third-party applications have affected the format, structure, and semantics of such short links. Almost all applications now create short links that require Internet access to remote services to “unshorten” then. Returned location information is often obfuscated, making it difficult for Organic Maps to open and use them.
+Organic Maps can open location links from other applications and services, like Google and Apple Maps. However, the recent changes in third-party applications have affected the format, structure, and semantics of such short links. Almost all applications now create short links that require Internet access to remote services to “unshorten” them. Returned location information is often obfuscated, making it difficult for Organic Maps to open and use them.
  
-The project aims to implement a web-service that will “unshorten” locations URIs from proprietary formats into a geo: format that is supported by almost all apps. This web-service should support popular map providers such as Google Maps, OpenStreetMap, Baidu Map, QQ Map, Nokia HERE, Yandex Maps, 2GIS, and others. This work should improve compatibility and interoperability between different mapping applications, making it easier for users to open and use short links in Organic Maps, and other mapping applications that support the geo: format.
+The project aims to implement a web service that will “unshorten” location URIs from proprietary formats into a geo: the format that is supported by almost all apps. This web service should support popular map providers such as Google Maps, OpenStreetMap, Baidu Map, QQ Map, Nokia HERE, Yandex Maps, 2GIS, and others. This work should improve compatibility and interoperability between different mapping applications, making it easier for users to open and use short links in Organic Maps, and other mapping applications that support the geo: format.
 
 **The definition of done:**
 
-- Organic Maps can open all actual formats of Google Maps,   OpenStreetMap, Baidu Map, QQ Map, Nokia HERE, Yandex Maps and 2GIS short links.
+- Organic Maps can open all actual formats of Google Maps,   OpenStreetMap, Baidu Map, QQ Map, Nokia HERE, Yandex Maps, and 2GIS short links.
 
 **Estimation:** medium, 175 hours
 
@@ -196,7 +205,7 @@ Note: A production-ready UI requires Android and/or iOS development skills. It i
 
 **Estimate:** hard, 350 hours
 
-**Required skills:** C++
+**Required Skills:** C++
 
 **Optional skills:** Android, iOS
 
