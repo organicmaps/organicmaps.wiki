@@ -216,6 +216,36 @@ Note: A production-ready UI requires Android and/or iOS development skills. It i
 - https://github.com/organicmaps/organicmaps/discussions/664
 - https://wiki.openstreetmap.org/wiki/OpenSeaMap
 
+
+## Convergent UI for (Mobile) Linux (and other desktop platforms) with Qt Quick or Kirigami
+
+The current Qt Widgets-based UI used on Linux is clunky and doesn't suit mobile touch-based devices.
+This is a pity because there is a lack of good navigation apps for Mobile Linux platforms, and Organic Maps could fill the gap.
+Having proper UI, Organic Maps could suit well for Pine64, Librem5, and other Linux-based mobile devices, and their communities would benefit a lot.
+
+Furthermore, the same interface can be in theory applied to other desktop platforms, including Windows, Linux, and Mac OS X.
+
+The idea is to implement QML/Qt Quick or Kirigami-based UI for Linux, capable to work equally well for mobile touch-based devices and desktops.
+
+The UI is going to be portable, so it could supersede UI implementations for other platforms in the future (at least on desktops).
+Ideally, the UI should resemble current UIs for Android or iOS platforms, as these are usable and look quite good. But also take into account our ideas (see existing issues) about improving it.
+
+**The definition of done:**
+- the new QML/Qt Quick or Kirigami-based UI concept is used for Mobile Linux devices and merged to the upstream Organic Maps project
+- the UI should be opt-in and selectable at build time
+- the UI should NOT break the existing development UI that helps us to debug and test Organic Maps on desktops
+
+**Estimate:** hard, 350 hours
+
+**Required skills:** C++, QML, CMake, Qt
+
+**Mentors:** @biodranik, @bam80
+
+**References:**
+- https://github.com/organicmaps/organicmaps/discussions/4408
+- https://github.com/orgs/organicmaps/discussions/4342#discussioncomment-5378999
+
+
 ## Other Ideas
 
 Please check [GitHub Issues with "Enhancement" label](https://github.com/organicmaps/organicmaps/issues?q=is%3Aopen+is%3Aissue+label%3AEnhancement).
