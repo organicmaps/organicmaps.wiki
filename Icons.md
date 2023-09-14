@@ -142,6 +142,13 @@
 <img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/clear/style-clear/symbols/remains-m.svg" width="50"  title="historic=fort &#10;historic=castle &#10;historic=ruins &#10;historic=city_gate"/> 
 <img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/clear/style-clear/symbols/tomb-m.svg" width="50" title="historic=tomb"/> 
 <img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/clear/style-clear/symbols/wayside_shrine-m.svg" width="50" title="historic=wayside_shrine"/> 
+<img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/clear/style-clear/symbols/aircraft-m.svg" width="50" title="historic=aircraft"/> 
+<img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/clear/style-clear/symbols/tank-m.svg" width="50" title="historic=tank"/> 
+<img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/clear/style-clear/symbols/wreck-m.svg" width="50" title="historic=wreck"/> 
+<img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/clear/style-clear/symbols/locomotive-m.svg" width="50" title="historic=locomotive"/> 
+<img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/clear/style-clear/symbols/cannon-m.svg" width="50" title="historic=cannon"/> 
+<img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/clear/style-clear/symbols/anchor-m.svg" width="50" title="historic=anchor"/> 
+<img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/clear/style-clear/symbols/stone-m.svg" width="50" title="historic=stone"/> 
 
 ## Accommodation
 
@@ -301,6 +308,7 @@
 <img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/clear/style-clear/symbols/theme_park-m.svg" width="50" title="tourism=theme_park"/> 
 <img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/clear/style-clear/symbols/toll_booth-m.svg" width="50" title="barrier=toll_booth"/> 
 <img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/clear/style-clear/symbols/factory-m.svg" width="50" title="man_made=works"/> 
+<img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/clear/style-clear/symbols/mine-m.svg" width="50" title="historic=mine"/> 
 
 ## Subways
 
