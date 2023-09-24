@@ -55,7 +55,7 @@
 <img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/clear/style-clear/symbols/painter-m.svg" width="50" title="craft=painter"/> 
 <img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/clear/style-clear/symbols/petshop-m.svg" width="50" title="shop=pet"/> 
 <img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/clear/style-clear/symbols/photo-shop-m.svg" width="50" title="shop=photo &#10;craft=photographer"/> 
-<img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/clear/style-clear/symbols/plumber-m.svg" width="50" title="craft=plumber"/> 
+<img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/clear/style-clear/symbols/plumber-m.svg" width="50" title="craft=plumber &#10;craft=hvac"/> 
 <img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/clear/style-clear/symbols/sawmill-m.svg" width="50" title="craft=sawmill"/> 
 <img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/clear/style-clear/symbols/seafood-shop-m.svg" width="50" title="shop=seafood"/> 
 <img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/clear/style-clear/symbols/second_hand_shop-m.svg" width="50" title="shop=second_hand"/> 
@@ -69,6 +69,11 @@
 <img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/clear/style-clear/symbols/toys-m.svg" width="50" title="shop=toys"/> 
 <img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/clear/style-clear/symbols/video-games-m.svg" width="50" title="shop=video_games"/> 
 <img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/clear/style-clear/symbols/winery-m.svg" width="50" title="craft=winery"/> 
+<img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/clear/style-clear/symbols/key_cutter-m.svg" width="50" title="craft=key_cutter"/> 
+<img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/clear/style-clear/symbols/caterer-m.svg" width="50" title="craft=caterer"/> 
+<img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/clear/style-clear/symbols/grinding_mill-m.svg" width="50" title="craft=grinding_mill"/> 
+<img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/clear/style-clear/symbols/handicraft-m.svg" width="50" title="craft=handicraft"/> 
+<img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/clear/style-clear/symbols/wholesale-m.svg" width="50" title="shop=wholesale"/> 
 
 ## Food & drinks
 
@@ -272,6 +277,7 @@
 <img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/clear/style-clear/symbols/entrance-s.svg" height="50" title="entrance=* &#10;amenity=loading_dock"/> 
 <img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/clear/style-clear/symbols/main_entrance-s.svg" height="50" title="entrance=main"/> 
 <img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/clear/style-clear/symbols/exit-s.svg" height="50" title="entrance=exit"/> 
+<img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/clear/style-clear/symbols/outdoor_seating-m.svg" width="50" title="leisure=outdoor_seating"/> 
 <img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/clear/style-clear/symbols/garden-m.svg" width="50" title="leisure=garden"/> 
 <img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/clear/style-clear/symbols/nparkf-m.svg" width="50" title="landuse=forest"/> 
 <img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/clear/style-clear/symbols/nparkf-outline-m.svg" width="50" title="boundary=national_park &#10;leisure=nature_reserve &#10;landuse=forest + name=*"/> 
