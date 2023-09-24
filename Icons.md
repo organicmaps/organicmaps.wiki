@@ -133,7 +133,7 @@
 <img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/clear/style-clear/symbols/stadium-m.svg" width="50" title="leisure=stadium"/> 
 <img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/clear/style-clear/symbols/theatre-m.svg" width="50" title="amenity=theatre"/> 
 <img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/clear/style-clear/symbols/toilets-m.svg" width="50" title="amenity=toilets"/> 
-<img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/clear/style-clear/symbols/tourism-m.svg" width="50" title="tourism=artwork &#10;tourism=attraction &#10;amenity=community_centre"/> 
+<img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/clear/style-clear/symbols/tourism-m.svg" width="50" title="tourism=artwork &#10;tourism=attraction"/> 
 <img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/clear/style-clear/symbols/zoo-m.svg" width="50" title="tourism=zoo &#10;tourism=attraction + attraction=animal"/> 
 <img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/clear/style-clear/symbols/aquarium-m.svg" width="50" title="tourism=aquarium"/> 
 <img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/clear/style-clear/symbols/historic-ship-m.svg" width="50" title="historic=ship"/> 
