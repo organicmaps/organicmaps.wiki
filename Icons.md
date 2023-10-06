@@ -75,7 +75,7 @@
 <img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/clear/style-clear/symbols/handicraft-m.svg" width="50" title="craft=handicraft"/> 
 <img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/clear/style-clear/symbols/wholesale-m.svg" width="50" title="shop=wholesale"/> 
 <img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/clear/style-clear/symbols/rental-m.svg" width="50" title="shop=rental"/> 
-<img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/clear/style-clear/symbols/shop-rental-bicycle-m.svg" width="50" title="shop=rental &#10;rental=bike"/> 
+<img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/clear/style-clear/symbols/shop-rental-bicycle-m.svg" width="50" title="shop=rental + rental=bike"/> 
 
 ## Food & drinks
 
