@@ -74,6 +74,8 @@
 <img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/clear/style-clear/symbols/grinding_mill-m.svg" width="50" title="craft=grinding_mill"/> 
 <img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/clear/style-clear/symbols/handicraft-m.svg" width="50" title="craft=handicraft"/> 
 <img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/clear/style-clear/symbols/wholesale-m.svg" width="50" title="shop=wholesale"/> 
+<img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/clear/style-clear/symbols/rental-m.svg" width="50" title="shop=rental"/> 
+<img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/clear/style-clear/symbols/shop-rental-bicycle-m.svg" width="50" title="shop=rental &#10;rental=bike"/> 
 
 ## Food & drinks
 
@@ -166,6 +168,7 @@
 
 ## Sports
 
+<img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/clear/style-clear/symbols/yoga-m.svg" width="50" title="sport=yoga"/> 
 <img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/clear/style-clear/symbols/america-football-m.svg" width="50" title="sport=american_football"/> 
 <img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/clear/style-clear/symbols/archery-m.svg" width="50" title="sport=archery &#10;sport=shooting"/> 
 <img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/clear/style-clear/symbols/australian-football-m.svg" width="50" title="sport=australian_football"/> 
@@ -180,7 +183,7 @@
 <img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/clear/style-clear/symbols/diving-m.svg" width="50" title="sport=diving &#10;sport=scuba_diving"/> 
 <img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/clear/style-clear/symbols/equestrian-m.svg" width="50" title="sport=equestrian"/> 
 <img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/clear/style-clear/symbols/golf-m.svg" width="50" title="sport=golf &#10;leisure=golf_course"/> 
-<img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/clear/style-clear/symbols/gym-m.svg" width="50" title="leisure=fitness_station &#10;leisure=fitness_centre"/> 
+<img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/clear/style-clear/symbols/fitness_station-m.svg" width="50" title="leisure=fitness_station"/> 
 <img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/clear/style-clear/symbols/handball-m.svg" width="50" title="sport=handball"/> 
 <img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/clear/style-clear/symbols/hockey-m.svg" width="50" title="sport=ice_hockey &#10;sport=field_hockey"/> 
 <img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/clear/style-clear/symbols/padel-m.svg" width="50" title="sport=padel"/> 
@@ -193,9 +196,8 @@
 <img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/clear/style-clear/symbols/table-tennis-m.svg" width="50" title="sport=table_tennis"/> 
 <img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/clear/style-clear/symbols/tennis-m.svg" width="50" title="sport=tennis"/> 
 <img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/clear/style-clear/symbols/volleyball-m.svg" width="50" title="sport=volleyball &#10;sport=beachvolleyball"/> 
-<img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/clear/style-clear/symbols/yoga-m.svg" width="50" title="sport=yoga"/> 
 
-## Car
+## Vehicle
 
 <img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/clear/style-clear/symbols/car_sharing-m.svg" width="50" title="amenity=car_rental &#10;amenity=car_sharing"/> 
 <img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/clear/style-clear/symbols/car-part-m.svg" width="50" title="shop=car_parts"/> 
@@ -204,8 +206,9 @@
 <img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/clear/style-clear/symbols/vehicle_inspection-m.svg" width="50" title="amenity=vehicle_inspection"/> 
 <img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/clear/style-clear/symbols/charging-station-m.svg" width="50" title="amenity=charging_station"/> 
 <img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/clear/style-clear/symbols/fuel-m.svg" width="50" title="amenity=fuel"/> 
-<img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/clear/style-clear/symbols/fuel-dispenser-m.svg" width="50" title="amenity=vending_machine + vending_fuel"/> 
 <img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/clear/style-clear/symbols/tire-repair-m.svg" width="50"/> 
+<img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/clear/style-clear/symbols/motorcycle_repair-m.svg" width="50"/>
+<img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/clear/style-clear/symbols/fuel-dispenser-m.svg" width="50" title="amenity=vending_machine + vending_fuel"/> 
 
 ## Health
 
@@ -293,7 +296,7 @@
 <img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/clear/style-clear/symbols/assembly_point-m.svg" width="50" title="emergency=assembly_point"/> 
 
 ## Other
-
+<img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/clear/style-clear/symbols/fitness_centre-m.svg" width="50" title="leisure=fitness_centre"/>
 <img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/clear/style-clear/symbols/airport_gate-m.svg" width="50" title="aeroway=gate"/> 
 <img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/clear/style-clear/symbols/atm-m.svg" width="50" title="amenity=atm"/> 
 <img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/clear/style-clear/symbols/bank-m.svg" width="50" title="amenity=bank &#10;shop=money_lender"/> 
