@@ -105,13 +105,19 @@
 ## Parking
 
 <img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/clear/style-clear/symbols/parking-m.svg" width="50" title="amenity=parking"/> 
+<img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/clear/style-clear/symbols/parking_private-m.svg" width="50" title="amenity=parking + access=private"/> 
 <img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/clear/style-clear/symbols/parking_entrance-m.svg" width="50" title="amenity=parking_entrance"/> 
+<img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/clear/style-clear/symbols/parking_entrance_private-m.svg" width="50" title="amenity=parking_entrance + access=private"/> 
 <img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/clear/style-clear/symbols/parking_pay-m.svg" width="50" title="amenity=parking + fee=*"/> 
 <img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/clear/style-clear/symbols/parking_underground-m.svg" width="50" title="amenity=parking + parking=underground"/> 
-<img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/clear/style-clear/symbols/parking_private-m.svg" width="50" title="amenity=parking + access=private"/> 
+<img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/clear/style-clear/symbols/parking_underground_private-m.svg" width="50" title="amenity=parking + parking=underground + access=private"/> 
+<img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/clear/style-clear/symbols/parking_underground_pay-m.svg" width="50" title="amenity=parking + parking=underground + fee=*"/> 
 <img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/clear/style-clear/symbols/bicycle-parking-m.svg" width="50" title="amenity=bicycle_parking"/> 
 <img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/clear/style-clear/symbols/motorcycle-parking-m.svg" width="50" title="amenity=motorcycle_parking"/> 
 <img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/clear/style-clear/symbols/parking-disabled-m.svg" width="50" title="amenity=parking_space + parking_space=disabled"/> 
+<img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/clear/style-clear/symbols/parking-s.svg" width="33" title="amenity=parking + parking=street_side &#10;amenity=parking + parking=lane"/> 
+<img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/clear/style-clear/symbols/parking_private-s.svg" width="33" title="amenity=parking + parking=street_side + access=private &#10;amenity=parking + parking=lane + access=private "/> 
+<img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/clear/style-clear/symbols/parking_pay-s.svg" width="33" title="amenity=parking + parking=street_side + fee=* &#10;amenity=parking + parking=lane + fee=*"/> 
 
 ## Tourism
 
