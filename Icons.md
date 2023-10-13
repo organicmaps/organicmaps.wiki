@@ -280,6 +280,7 @@
 <img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/clear/style-clear/symbols/storage-tank.svg" width="50" title="man_made=silo &#10;man_made=storage_tank"/> 
 <img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/clear/style-clear/symbols/survey_point-m.svg" width="50" title="man_made=survey_point"/> 
 <img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/clear/style-clear/symbols/vending-m.svg" width="50" title="amenity=payment_terminal &#10;amenity=vending_machine"/> 
+<img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/clear/style-clear/symbols/excrement_bags-m.svg" width="50" title="amenity=vending_machine + vending=excrement_bags"/> 
 <img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/clear/style-clear/symbols/volcano-m.svg" width="50" title="natural=volcano"/> 
 <img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/clear/style-clear/symbols/waste-basket-m.svg" width="50" title="landuse=landfill &#10;amenity=waste_disposal"/>  
 <img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/clear/style-clear/symbols/windmill-m.svg" width="50" title="man_made=windmill"/> 
