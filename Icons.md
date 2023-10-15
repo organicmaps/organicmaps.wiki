@@ -147,6 +147,7 @@
 <img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/clear/style-clear/symbols/historic-ship-m.svg" width="50" title="historic=ship"/> 
 <img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/clear/style-clear/symbols/community-m.svg" width="50" title="amenity=community_centre &#10;amenity=conference_centre &#10;amenity=events_venue &#10;amenity=exhibition_centre"/> 
 <img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/clear/style-clear/symbols/public_bath-m.svg" width="50" title="amenity=public_bath &#10;leisure=sauna &#10;shop=massage"/> 
+<img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/clear/style-clear/symbols/theme_park-m.svg" width="50" title="tourism=theme_park"/> 
 <img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/clear/style-clear/symbols/viewpoint-m.svg" width="50" title="tourism=viewpoint"/> 
 <img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/clear/style-clear/symbols/archaeological-site-m.svg" width="50" title="historic=archaeological_site"/> 
 <img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/clear/style-clear/symbols/cross-m.svg" width="50" title="historic=memorial + memorial=cross &#10;historic=wayside_cross"/> 
@@ -245,7 +246,6 @@
 ## Outdoors
 
 <img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/clear/style-clear/symbols/bbq-m.svg" width="50" title="amenity=bbq"/> 
-<img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/clear/style-clear/symbols/beach-m.svg" width="50" title="leisure=beach_resort"/> 
 <img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/clear/style-clear/symbols/bench.svg" width="50" title="amenity=bench"/> 
 <img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/clear/style-clear/symbols/bicycle-repair-station.svg" width="50" title="amenity=bicycle_repair_station"/> 
 <img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/clear/style-clear/symbols/board.svg" width="50" title="tourism=information + information=board"/> 
@@ -303,6 +303,7 @@
 <img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/clear/style-clear/symbols/assembly_point-m.svg" width="50" title="emergency=assembly_point"/> 
 
 ## Other
+<img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/clear/style-clear/symbols/beach-m.svg" width="50" title="leisure=beach_resort"/> 
 <img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/clear/style-clear/symbols/fitness_centre-m.svg" width="50" title="leisure=fitness_centre"/>
 <img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/clear/style-clear/symbols/airport_gate-m.svg" width="50" title="aeroway=gate"/> 
 <img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/clear/style-clear/symbols/atm-m.svg" width="50" title="amenity=atm"/> 
@@ -321,7 +322,6 @@
 <img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/clear/style-clear/symbols/police-m.svg" width="50" title="amenity=police"/> 
 <img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/clear/style-clear/symbols/prison-m.svg" width="50" title="amenity=prison"/> 
 <img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/clear/style-clear/symbols/public-building-m.svg" width="50" title="amenity=courthouse"/> 
-<img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/clear/style-clear/symbols/theme_park-m.svg" width="50" title="tourism=theme_park"/> 
 <img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/clear/style-clear/symbols/toll_booth-m.svg" width="50" title="barrier=toll_booth"/> 
 <img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/clear/style-clear/symbols/factory-m.svg" width="50" title="man_made=works"/> 
 <img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/clear/style-clear/symbols/mine-m.svg" width="50" title="historic=mine"/> 
