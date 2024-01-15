@@ -265,7 +265,7 @@
 <img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/clear/style-clear/symbols/lift_gate-m.svg" width="50" title="barrier=lift_gate &#10;barrier=swing_gate"/> 
 <img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/clear/style-clear/symbols/lighthouse-m.svg" width="50" title="man_made=lighthouse"/> 
 <img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/clear/style-clear/symbols/map.svg" width="50" title="tourism=information + information=map"/> 
-<img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/clear/style-clear/symbols/mountain-pass.svg" width="50" title="natural=saddle &#10;mountain_pass=*"/> 
+<img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/clear/style-clear/symbols/mountain-pass-m.svg" width="50" title="natural=saddle &#10;mountain_pass=*"/> 
 <img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/clear/style-clear/symbols/parking-meter-m.svg" width="50" title="amenity=vending_machine + vending=parking_tickets"/> 
 <img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/clear/style-clear/symbols/parcel_locker-m.svg" width="50" title="amenity=parcel_locker"/> 
 <img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/clear/style-clear/symbols/peakt-m.svg" width="50" title="natural=peak &#10;natural=rock"/> 
