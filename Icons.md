@@ -285,9 +285,9 @@
 <img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/clear/style-clear/symbols/volcano-m.svg" title="natural=volcano"/> 
 <img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/clear/style-clear/symbols/waste-basket-m.svg" title="landuse=landfill &#10;amenity=waste_disposal"/>  
 <img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/clear/style-clear/symbols/windmill-m.svg" title="man_made=windmill"/> 
-<img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/clear/style-clear/symbols/entrance-s.svg" height="50" title="entrance=* &#10;amenity=loading_dock"/> 
-<img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/clear/style-clear/symbols/main_entrance-s.svg" height="50" title="entrance=main"/> 
-<img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/clear/style-clear/symbols/exit-s.svg" height="50" title="entrance=exit"/> 
+<img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/clear/style-clear/symbols/entrance-s.svg" title="entrance=* &#10;amenity=loading_dock"/> 
+<img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/clear/style-clear/symbols/main_entrance-s.svg" title="entrance=main"/> 
+<img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/clear/style-clear/symbols/exit-s.svg" title="entrance=exit"/> 
 <img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/clear/style-clear/symbols/outdoor_seating-m.svg" title="leisure=outdoor_seating"/> 
 <img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/clear/style-clear/symbols/compressed_air-m.svg" title="amenity=compressed_air"/> 
 <img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/clear/style-clear/symbols/garden-m.svg" title="leisure=garden"/> 
