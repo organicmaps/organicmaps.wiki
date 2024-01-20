@@ -224,7 +224,8 @@
 <img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/clear/style-clear/symbols/audiologist-m.svg" title="healthcare=audiologist"/> 
 <img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/clear/style-clear/symbols/blood_donation-m.svg" title="healthcare=blood_donation"/> 
 <img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/clear/style-clear/symbols/dentist-m.svg" title="amenity=dentist"/> 
-<img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/clear/style-clear/symbols/hospital-m.svg" title="amenity=hospital &#10;building=hospital &#10;amenity=clinic &#10;amenity=doctors"/> 
+<img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/clear/style-clear/symbols/hospital-m.svg" title="amenity=hospital &#10;amenity=clinic &#10;amenity=doctors"/> 
+<img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/clear/style-clear/symbols/clinic-m.svg" title="amenity=clinic &#10;amenity=doctors"/> 
 <img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/clear/style-clear/symbols/optometrist-m.svg" title="healthcare=optometrist"/> 
 <img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/clear/style-clear/symbols/pharmacy-m.svg" title="amenity=pharmacy"/> 
 <img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/clear/style-clear/symbols/podiatrist-m.svg" title="healthcare=podiatrist"/> 
