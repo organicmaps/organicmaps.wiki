@@ -252,6 +252,37 @@ It may also be worth taking a look at other app implementations if they have a c
 - https://www2.jpl.nasa.gov/srtm/
 - https://wiki.openstreetmap.org/wiki/Hillshading
 
+
+## Improved OpenStreetMap editor
+
+Organic Maps allows adding or editing POIs on the map even offline, and uploading all edits directly into OpenStreetMap when the connection is available again. One of the main project missions is to improve the data quality in OpenStreetMap by filling the gaps and keeping information up to date. This goal is reachable by providing an easy-to-use tool that helps anyone (even your granny) to improve the map data for everyone.
+
+There are a [lot of issues and features](https://github.com/organicmaps/organicmaps/issues?q=is%3Aissue+is%3Aopen+label%3AEditor+) related to Editor in Organic Maps. 
+
+Some advanced ideas:
+- Add missing roads speed limit info and other important traffic signs or turn restrictions
+- Add speed cameras and traffic lights
+- Upload recorded tracks to OpenStreetMap to draw missing roads later, or directly draw roads using the recorded data
+- Recognize street names or road signs using a camera
+- An easy way to map public transport stops and routes
+
+**The definition of done:**
+
+- There is no hard definition yet, feel free to offer your idea
+
+**Estimate:** can be any
+
+**Required skills:** C++ or iOS/Android for the UI-related tasks
+
+**Mentors:** [@biodranik](https://github.com/biodranik/)
+
+**References:**
+
+- https://www.openstreetmap.org/
+- https://wiki.openstreetmap.org/wiki/Editors
+- https://github.com/organicmaps/organicmaps/issues?q=is%3Aissue+is%3Aopen+label%3AEditor+
+
+
 ## Other Ideas
 
 Please check [GitHub Issues](https://github.com/organicmaps/organicmaps/issues) for inspiration and let us know. Please be realistic in terms of Organic Maps product focus and complexity.
