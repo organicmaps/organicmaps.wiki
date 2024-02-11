@@ -45,9 +45,10 @@ Obtanium will check for updates and show the release notes:
 
 <img src="https://github.com/organicmaps/organicmaps/assets/1799054/a51acf45-0736-4f56-a9c0-e8fd71049c2d" width="350px" alt="The release notes for Organic Maps">
 
-Now Organic Maps will be automatically updated as soon as new official releases are published on GitHub by developers.
+Now Organic Maps will be automatically updated as soon as new official releases are published on GitHub by developers. No more unpredictable delays caused by unreliable third-parties and middlemen.
 
-No more unpredictable delays by third-parties and middlemen.
+⚠️ The March 2024 update of Organic Maps on GitHub [will change the internal application identifier](https://github.com/organicmaps/organicmaps/pull/7359) from `app.organicmaps` to `app.organicmaps.web` to allow installation of Web (GitHub) version alongside versions from stores. This change will require migration from the old version to the new app. Detailed instructions will be provided.
+
 
 
 
