@@ -26,7 +26,7 @@ This project aims to consolidate and normalize the elevation data, to create a q
 - A number of scripts/tools/binaries to extract and normalize elevation data from different sources (see references below)
 - Appropriate documentation
 
-**Estimation:** medium, 175 hours
+**Estimation:** intermediate complexity, 175 hours
 
 **Required skills**: Large data processing
 
@@ -43,7 +43,7 @@ This project aims to consolidate and normalize the elevation data, to create a q
 
 There are many sources of satellite imagery data of different quality with different licenses. This task is about researching these sources, documenting them, creating necessary tools/toolchains to get/update the data, and normalizing/preparing the data to be served to our worldwide users.
 
-**Estimation:** medium, 175 hours
+**Estimation:** intermediate complexity, 175 hours
 
 **Required skills**: Large data processing
 
@@ -61,7 +61,7 @@ There are many sources of satellite imagery data of different quality with diffe
 
 This task is about downloading, caching, and rendering existing satellite imagery tiles in Organic Maps iOS/Android application. As a result, a user can optionally enable or disable the satellite imagery layer in Organic Maps while seeing other map objects on top of it.
 
-**Estimation:** large, 350 hours
+**Estimation:** hard complexity, 175 hours
 
 **Required skills**: C++, ideally also some OpenGL/Metal/Vulkan and networking experience
 
@@ -87,7 +87,7 @@ The ability to record tracks is one of the most asked features of our community.
 - The battery is not drained quickly, so users can finish their journey.
 - A recorded track is displayed on the map and added to the Bookmarks and Tracks.
 
-**Estimate:** medium, 175 hours
+**Estimate:** intermediate complexity, 175 hours
 
 **Required Skills:** a bit of C++ for the core part, Java for the UI part
 
@@ -110,7 +110,7 @@ The ability to record tracks is one of the most asked features of our community.
 - The battery is not drained quickly, so users can finish their journey.
 - A recorded track is displayed on the map and added to the Bookmarks and Tracks.
 
-**Estimate:** medium, 175 hours
+**Estimate:** intermediate complexity, 175 hours
 
 **Required Skills:** a bit of C++ for the core part, Swift/Objective C for the UI part
 
@@ -132,7 +132,7 @@ This project aims to add support for GeoJSON. GeoJSON has been widely adopted by
 - Users can import and export bookmarks and tracks in GeoJSON format
 - Imported bookmarks and tracks are properly displayed on the map and in the Bookmarks and Tracks dialog
 
-**Estimation:** small, 90 hours
+**Estimation:** intermediate complexity, 90 hours
 
 **Required Skills:** C++
 
@@ -159,9 +159,9 @@ We suggest adding the ability to build routes and navigate waterways to the app.
 
 Note: A production-ready UI requires Android and/or iOS development skills. It is possible to implement only the core features in C++ and leave all app/UI integration for other contributors.
 
-**Estimate:** hard, 350 hours
+**Estimate:** hard complexity, 350 hours
 
-**Required Skills:** C++
+**Required Skills:** C++, algorithms, OpenStreetMap data structures
 
 **Optional skills:** Android, iOS
 
@@ -184,9 +184,9 @@ Organic Maps uses a custom two-side A* algo for offline routing that should be i
 - A user can choose from more than one alternative route while planning the trip by selecting a route on the map.
 - Each route uses different criteria: the fastest one, the shortest one, with fewer (left) turns, etc.
 
-**Estimate:** hard, 350 hours
+**Estimate:** hard complexity, 350 hours
 
-**Required skills:** C++
+**Required skills:** C++, algorithms, OpenStreetMap data structures
 
 **Mentors:** [@vng](https://github.com/vng/), [@biodranik](https://github.com/biodranik/)
 
@@ -209,9 +209,9 @@ There are different ways to approach this important task, and different areas of
 - The same approach/architecture can be later scaled and used for any other worldwide region or city.
 - An easy-to-use GTFS feed validation tool for transport agencies and OSM editors is an alternative good outcome of this task.
 
-**Estimate:** hard, 350 hours
+**Estimate:** hard complexity, 350 hours
 
-**Required skills:** Python, C++, GTFS
+**Required skills:** Python, C++, GTFS, any other necessary tool/technology to make a scalable service (Rust? Golang?)
 
 **Mentors:** [@vng](https://github.com/vng/), [@biodranik](https://github.com/biodranik/)
 
@@ -238,10 +238,11 @@ It may also be worth taking a look at other app implementations if they have a c
 - It should be possible to instantly get an altitude at almost any coordinate in the World.
 - Ideally, an updated dynamic isolines generation/displaying is also implemented.
 - Ideally, a hillshades algorithm is also implemented.
+- OSMand has already implemented that feature, some ideas can be checked in their open-source implementation.
 
-**Estimate:** hard, 350 hours
+**Estimate:** hard complexity, 350 hours
 
-**Required skills:** C++
+**Required skills:** C++, algorithms
 
 **Mentors:** [@vng](https://github.com/vng/), [@biodranik](https://github.com/biodranik/)
 
@@ -260,7 +261,7 @@ Organic Maps allows adding or editing POIs on the map even offline, and uploadin
 There are a [lot of issues and features](https://github.com/organicmaps/organicmaps/issues?q=is%3Aissue+is%3Aopen+label%3AEditor+) related to Editor in Organic Maps. 
 
 Some advanced ideas:
-- Add missing roads speed limit info and other important traffic signs or turn restrictions
+- Add missing road speed limit info and other important traffic signs or turn restrictions
 - Add speed cameras and traffic lights
 - Upload recorded tracks to OpenStreetMap to draw missing roads later, or directly draw roads using the recorded data
 - Recognize street names or road signs using a camera
@@ -270,7 +271,7 @@ Some advanced ideas:
 
 - There is no hard definition yet, feel free to offer your idea
 
-**Estimate:** can be any
+**Estimate:** can be any, depending on the task/area
 
 **Required skills:** C++ or iOS/Android for the UI-related tasks
 
