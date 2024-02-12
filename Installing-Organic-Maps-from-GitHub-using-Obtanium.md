@@ -5,6 +5,8 @@
 <img src="https://github.com/organicmaps/organicmaps/assets/1799054/2dd2aaa1-53c1-46a0-9218-ea4489847ab5" width="350px" alt="Obtainum ">
 <img src="https://github.com/organicmaps/organicmaps/assets/1799054/63e92650-5fae-42e0-98c5-ee4cf2321bdc"  width="350px" alt="Organic Maps installed via Obtainum">
 
+https://github.com/organicmaps/organicmaps/assets/1799054/e3dce2fa-a435-4023-99be-a4f768afc41f
+
 Install Obtanium from [GitHub Releases page](https://github.com/ImranR98/Obtainium/releases). 
 
 **[Click here to download APK](https://github.com/ImranR98/Obtainium/releases/latest/download/app-release.apk)**
@@ -48,7 +50,6 @@ Obtanium will check for updates and show the release notes:
 Now Organic Maps will be automatically updated as soon as new official releases are published on GitHub by developers. No more unpredictable delays caused by unreliable third-parties and middlemen.
 
 ⚠️ The March 2024 update of Organic Maps on GitHub [will change the internal application identifier](https://github.com/organicmaps/organicmaps/pull/7359) from `app.organicmaps` to `app.organicmaps.web` to allow installation of Web (GitHub) version alongside versions from stores. This change will require migration from the old version to the new app. Detailed instructions will be provided.
-
 
 
 
