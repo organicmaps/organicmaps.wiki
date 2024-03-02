@@ -21,58 +21,43 @@ November 22 | Deadline for technical writer to complete the documentation projec
 December 10 | Deadline for organization administrators to submit the final project evaluation
 December 13 | Google announces program results
 
+## Participating
 
-## Project ideas
-
-See Google's [organization proposal template](https://developers.google.com/season-of-docs/docs/org-proposal-template) and [project ideas](https://developers.google.com/season-of-docs/docs/project-ideas). 
-
-New project ideas are welcome! To add a project, copy this template into a new section. In 2024, the Organic Maps will select one project and, if accepted by Google, hire one technical writer to complete the project. 
-
-### 1. Complete the end-user F.A.Q.
-
-#### Problem
-
-Many users have questions regarding the functionality, features, and usage of the Organic Maps mobile app. Without a comprehensive F.A.Q. section, users may encounter difficulties in understanding and utilizing the app effectively, leading to frustration and reduced user satisfaction.
-
-#### Scope
-
-The scope of this task involves creating an end-user F.A.Q. section that addresses common questions, concerns, and inquiries related to the Organic Maps mobile app. The F.A.Q. should cover various aspects of the app, including but not limited to installation, navigation, features, settings, troubleshooting, and support.
-
-#### Success Criteria
-
-1. **Comprehensive Coverage**: The F.A.Q. should cover a wide range of topics and address common user queries comprehensively.
-2. **Clarity and Conciseness**: Each question and corresponding answer should be clear, concise, and easy to understand for users of all levels of technical proficiency.
-3. **Accessibility**: The F.A.Q. should be easily accessible within the app, preferably through a dedicated section in the app's menu or settings.
-4. **Updated Information**: Ensure that the F.A.Q. reflects the latest version of the Organic Maps app, including any recent updates or changes.
-5. **User Feedback Integration**: Consider incorporating feedback from user testing and previous user inquiries to address common pain points and improve the overall effectiveness of the F.A.Q.
-
-#### Skills
-
-- **Technical Writing**: Ability to communicate complex technical concepts in a clear and understandable manner suitable for end-users.
-- **User Experience (UX) Design**: Understanding of user needs and preferences to create an intuitive and user-friendly F.A.Q. layout and navigation.
-- **Knowledge of Organic Maps**: Familiarity with the features, functionalities, and settings of the Organic Maps mobile app to accurately address user inquiries.
-- **Communication**: Ability to collaborate with stakeholders, including developers, designers, and product managers, to gather relevant information and ensure alignment with the app's objectives and user needs.
-- **Quality Assurance**: Thorough testing and validation of the F.A.Q. content to ensure accuracy, completeness, and effectiveness in addressing user queries.
-
-#### See also
-
-- [Existing FAQ in the app](https://github.com/organicmaps/organicmaps/blob/master/data/faq.html)
-- [Initial draft of the F.A.Q. section for Web](https://github.com/organicmaps/organicmaps.github.io/pull/185)
-- [Add App FAQs PR](https://github.com/organicmaps/organicmaps.github.io/pull/204)
-- [Import FAQ from the main repo](https://github.com/organicmaps/organicmaps.github.io/pull/115)
-
-## Submitting a technical writer statement of interest
-
-Make sure to read Google's [technical writer guide](https://developers.google.com/season-of-docs/docs/tech-writer-guide).
+In 2024, the Organic Maps will select one project and, if accepted by Google, hire one technical writer to complete the project. See Google's [organization proposal template](https://developers.google.com/season-of-docs/docs/org-proposal-template) and [project ideas](https://developers.google.com/season-of-docs/docs/project-ideas). 
 
 To apply for Season of Docs,
 
-1. Choose a project from the list of project ideas above, and write a statement of interest using [Google's statement of interest template](https://developers.google.com/season-of-docs/docs/tech-writer-statement). Make sure your statement of interest includes a detailed description of how you would approach the project, a timeline for your work, and a budget that follows [Google's budget guidelines](https://developers.google.com/season-of-docs/docs/org-proposal-template#project_budget).
-2. [Create a ticket](https://github.com/organicmaps/organicmaps/issues/new/choose) in https://github.com/organicmaps/organicmaps/ GitHub Project with your statement of interest in the task description. Make sure your task is tagged with the [Documentation](https://github.com/organicmaps/organicmaps/labels/Documentation) label. Organization admins may ask questions by commenting on the task.
+1. Make sure to read Google's [technical writer guide](https://developers.google.com/season-of-docs/docs/tech-writer-guide).
+2. Choose an idea from the list of project ideas below, or create a new one. New project ideas are welcome! To add a project, [create a ticket](https://github.com/organicmaps/organicmaps.github.io/issues/new) in https://github.com/organicmaps/organicmaps.github.io (web-site) or https://github.com/organicmaps/organicmaps/ (the primary repo) GitHub projects using the template below. Make sure your ticket is tagged with the [Google Season of Docs](https://github.com/organicmaps/organicmaps.github.io/issues?q=is%3Aissue+is%3Aopen+label%3A%22Google+Season+of+Docs%22) label. 
+```
+#### Problem
+
+#### Scope
+
+#### Success Criteria
+
+#### Skills
+
+#### See also
+
+- <link>
+- <link>
+- <link>
+```
+3. Write a statement of interest using [Google's statement of interest template](https://developers.google.com/season-of-docs/docs/tech-writer-statement). Make sure your statement of interest includes a detailed description of how you would approach the project, a timeline for your work, and a budget that follows [Google's budget guidelines](https://developers.google.com/season-of-docs/docs/org-proposal-template#project_budget).
+4. Add your proposal to an idea ticket created on the first step.
+5. Organization admins will communicate to you by commenting on the task.
 
 ## Volunteering to support a project
 
 Google offers a stipend of $500 USD to community members who help answer questions, review work, and generally take on a considerable mentorship or guidance role in the selected documentation project. If you're interested in helping support a project, please drop a message to hello@organicmaps.app.
+
+## Project ideas
+
+Please check for GitHub Issues tagged with **Google Season of Docs** label:
+
+- [Web-site repository](https://github.com/organicmaps/organicmaps.github.io/issues?q=is%3Aissue+is%3Aopen+label%3A%22Google+Season+of+Docs%22)
+- [Primary repository](https://github.com/organicmaps/organicmaps/issues?q=is%3Aissue+is%3Aopen+label%3A%22Google+Season+of+Docs%22)
 
 ## Contact
 
