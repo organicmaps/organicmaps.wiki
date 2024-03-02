@@ -28,7 +28,7 @@ In 2024, the Organic Maps will select one project and, if accepted by Google, hi
 To apply for Season of Docs,
 
 1. Make sure to read Google's [technical writer guide](https://developers.google.com/season-of-docs/docs/tech-writer-guide).
-2. Choose an idea from the list of project ideas below, or create a new one. New project ideas are welcome! To add a project, [create a ticket](https://github.com/organicmaps/organicmaps.github.io/issues/new) in https://github.com/organicmaps/organicmaps.github.io (web-site) or https://github.com/organicmaps/organicmaps/ (the primary repo) GitHub projects using the template below. Make sure your ticket is tagged with the [Google Season of Docs](https://github.com/organicmaps/organicmaps.github.io/issues?q=is%3Aissue+is%3Aopen+label%3A%22Google+Season+of+Docs%22) label. 
+2. Choose an existing idea from the [list of project ideas below](#ideas), or create a new one. New project ideas are welcome! To add a idea, create a ticket in (https://github.com/organicmaps/organicmaps.github.io/issues/new) (web-site) or (https://github.com/organicmaps/organicmaps/issues/new) (primary) GitHub repositories using the template below. Make sure your ticket is tagged with the **Google Season of Docs** label. 
 ```
 #### Problem
 
@@ -45,12 +45,14 @@ To apply for Season of Docs,
 - <link>
 ```
 3. Write a statement of interest using [Google's statement of interest template](https://developers.google.com/season-of-docs/docs/tech-writer-statement). Make sure your statement of interest includes a detailed description of how you would approach the project, a timeline for your work, and a budget that follows [Google's budget guidelines](https://developers.google.com/season-of-docs/docs/org-proposal-template#project_budget).
-4. Add your proposal to an idea ticket created on the first step.
+4. Add a link to your proposal to the idea GitHub Issue created on the first step.
 5. Organization admins will communicate to you by commenting on the task.
 
 ## Volunteering to support a project
 
 Google offers a stipend of $500 USD to community members who help answer questions, review work, and generally take on a considerable mentorship or guidance role in the selected documentation project. If you're interested in helping support a project, please drop a message to hello@organicmaps.app.
+
+<a name="ideas"></a>
 
 ## Project ideas
 
