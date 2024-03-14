@@ -198,6 +198,16 @@ Organic Maps uses a custom two-side A* algo for offline routing that should be i
 
 ## Public Transport Support
 
+There are many possible subtasks in this important and complex task. For example:
+- Display route numbers from OSM on the map when a bus/tram/train stop is selected
+- Extend [Subway Preprocessor](https://github.com/alexey-zakharenkov/subways) written in Python to also produce tram, bus and other transport types data in addition to already supported subways/metro/light-rails.
+- Display bus/tram routes from OSM on the map in addition to currently displayed subway/metro/light-rail routes
+- Build a public transport route offline using not only subways/metro but also trams/buses and other types of transport from OSM
+- Match external GTFS schedules data with existing OSM data
+- Build (offline) routes taking real-time schedules into account
+- Efficiently collect and pre-process GTFS and other Public Transport data on a server for mass client distribution and CDN caching
+- Efficiently transfer, cache and use in offline pre-processed schedules data in C++ client code of Organic Maps
+
 Currently, the app only supports subways in major cities. You can finish implementing the experimental feature of GTFS public transport and use it inside the Organic Maps app. It includes all transit types defined by [GTFS](https://developers.google.com/transit/gtfs/reference) specification: bus, train, ferry, aerial lifts of different kinds, trolleybus, and much more. This project is about getting a general-available version of the app with the support of some or all GTFS public transport types. The biggest challenge is to properly map GTFS data to OSM data.
 
 There are different ways to approach this important task, and different areas of its implementation (server-side, client-side, map data generator). Please check [all related issues](https://github.com/organicmaps/organicmaps/issues?q=is%3Aissue+is%3Aopen+label%3A%22Public+Transport%22+) first to have a better understanding.
@@ -217,6 +227,7 @@ There are different ways to approach this important task, and different areas of
 
 **References:**
 
+- https://github.com/alexey-zakharenkov/subways
 - https://developers.google.com/transit/gtfs
 - https://cdn.organicmaps.app/subway/index.html
 - https://github.com/organicmaps/organicmaps/issues/790
