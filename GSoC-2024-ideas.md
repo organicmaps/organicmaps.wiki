@@ -1,6 +1,6 @@
 # Google Summer of Code 2024 Ideas
 
-Please find below the preliminary list of ideas we would like to explore during this season of Google Summer of Code 2024. The list is not comprehensive. Please feel free to suggest any new ideas and features. [GitHub issues](https://github.com/organicmaps/organicmaps/issues) can be used for inspiration. Please join [the community](https://github.com/organicmaps/organicmaps#feedback) to ask questions and discuss ideas.
+Please find below the preliminary list of ideas we would like to explore during this season of Google Summer of Code 2024. The list is not comprehensive. Please feel free to suggest any new ideas and features. [GitHub issues](https://github.com/organicmaps/organicmaps/issues) or [major features](https://organicmaps.app/donate/#why-a-free-project-needs-money) can be used for inspiration. Keep in mind that you can also implement only a part of some complex feature. Please join [the community](https://github.com/organicmaps/organicmaps#feedback) to ask questions and discuss ideas.
 
 You can apply to the program [here](https://summerofcode.withgoogle.com/programs/2024/organizations/organic-maps).
 
