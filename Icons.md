@@ -465,3 +465,23 @@
 <img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/clear/style-clear/symbols/subway-yerevan-m.svg" /> 
 <img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/clear/style-clear/symbols/subway-yokohama-m.svg" /> 
 
+# List of sources and resources:
+The used icons are either licensed from third parties or made by contributors. Here's a list of current resources with compatible licence the project is using or could potentially use:
+
+
+SET | LINK | LICENSE
+-- | -- | --
+Material Design Icons | https://github.com/google/material-design-icons | Apache-2.0 License
+Font Awesome Free | https://github.com/FortAwesome/Font-Awesome | CC BY 4.0 License
+Evericon | http://www.evericons.com/ | Free
+Remixicon | https://github.com/Remix-Design/remixicon | Apache-2.0 License
+Entypo | https://github.com/danielbruce/entypo | CC BY-SA
+Nova | https://github.com/scadini/nova-icon | MIT
+Bytesize | https://github.com/danklammer/bytesize-icons | MIT
+Boxicons | https://boxicons.com/ | MIT
+Tabler | https://tablericons.com/ | MIT
+(potential) SJJB |[sjjb.co.uk](https://www.sjjb.co.uk/mapicons/contactsheet) [GitHub:sjjb.co.uk](https://github.com/twain47/Open-SVG-Map-Icons/tree/master/svg) | CC Public Domain Dedication
+
+
+
+
