@@ -1,6 +1,14 @@
-We use a variety of tools outside of GitHub to collaborate. Here are some of them:
+Frequent contributors use a variety of tools outside of GitHub to collaborate. Here are some of them:
 
-Name| Link | Access
--- | -- | --
-General Project|[Figma - General](https://www.figma.com/file/7TnH4biaVjEcwfgsXPoaQn/ASO-OMAPS?type=design&mode=design&t=eBwYxIQId2Te0Nzw-0)|Permission required
-Icons|[Figma - Icons](https://www.figma.com/file/n2m11UyvO98ipgQBtGLaYm/Icons-for-Organic-Maps?type=design&node-id=0-1&mode=design&t=OnsFxS93g5Mr8NZK-0)|Permission required
+Tool| Name & Link | Access | Other
+-- | -- | -- | --
+Figma|[General](https://www.figma.com/file/7TnH4biaVjEcwfgsXPoaQn/ASO-OMAPS?type=design&mode=design&t=eBwYxIQId2Te0Nzw-0)|Permission required|
+Figma|[App Features](https://www.figma.com/file/nYquGx60mBM3QQXBEce44A/OM-App-Features)|Permission required|
+Figma|[About Page](https://www.figma.com/file/dcIPOYtb5LVwpMtfS67myA/OM-App---About-Page)|Permission required|
+Figma|[Place Page](https://www.figma.com/file/4IJ7QbJ207Z66OQTXRuBlF)|Permission required|
+Figma|[Icons](https://www.figma.com/file/n2m11UyvO98ipgQBtGLaYm/Organic-Maps-Icons?type=design&node-id=490%3A2&mode=design&t=d4WiTmASWQesItnB-1)|Public view|
+Figma|[Search](https://www.figma.com/file/NVxK4owQmNjEyjPCxHcvmS)|Permission required|
+Figma|[Route Planning](https://www.figma.com/file/u9l4ytCVy3UFIyniAJLAy5)|Permission required|
+Figma|[Downloads](https://www.figma.com/file/XVyP362pKaBtqEcyyTbsIJ)|Permission required|
+Google Drive|[Design Folder](https://drive.google.com/drive/folders/1qZ1FtmBXSne6jyon--eLY3lofUL8WmXi)|Permission required|
+Google Sheet|[Icon Origin List](https://docs.google.com/spreadsheets/d/1trliZW_VhaQ05h335NopBuIXhcRkvE7e)|Permission required| Currently out of sync
