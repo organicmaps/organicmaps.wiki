@@ -147,6 +147,59 @@ This project aims to add support for GeoJSON. GeoJSON has been widely adopted by
 - https://github.com/organicmaps/organicmaps/issues/4403
 
 
+## GPX export Support
+
+Many users want to export their bookmarks and tracks in GPX format. This become more important after implementing route saving and sharing.
+
+GPX is a popular format for many other apps. The goal of this task is to allow users exporting GPX in the same way as they are exporting bookmarks and tracks now using KML/KMZ
+
+Check existing implementation and tests for GPX import and KML import/export to better understand the issue.
+
+**The definition of done:**
+
+- Users can export bookmarks and tracks in GPX format
+- Exported bookmarks and tracks are properly displayed when imported to Organic Maps and other popular apps
+
+**Estimation:** intermediate complexity, 90 hours
+
+**Required Skills:** C++
+
+**Mentors:** [@vng](https://github.com/vng/), [@biodranik](https://github.com/biodranik/)
+
+**References:**
+
+- https://en.wikipedia.org/wiki/GPS_Exchange_Format
+- https://www.topografix.com/GPX/1/1/
+- https://github.com/organicmaps/organicmaps/issues/5271
+
+
+## Save built route and export it in KML
+
+Users are asking us to save built routes to use them later or to share them with other users/to other devices.
+
+Internally, all data (bookmarks and tracks) is already stored in KML format. Built routes should be saved in a similar matter, with the ability to provide necessary directions. This task requires testing in different use cases.
+
+Check existing implementation and tests for KML to understand the issue better.
+
+**The definition of done:**
+
+- Users can save routes in KML
+- The saved route is displayed on the map
+- The saved route can be seen in the Bookmarks and Tracks dialog
+- The saved route is properly exported to and then imported to other apps that support KML
+
+**Estimation:** intermediate complexity, 90 hours
+
+**Required Skills:** C++
+
+**Mentors:** [@vng](https://github.com/vng/), [@biodranik](https://github.com/biodranik/)
+
+**References:**
+
+- https://en.wikipedia.org/wiki/Keyhole_Markup_Language
+- https://github.com/organicmaps/organicmaps/issues/1785
+
+
 ## Waterways Navigation and Routing (rivers, lakes, seas)
 
 According to publicly available information, there are more than 2 million kilometers of waterways. Seas, rivers, and lakes are used by kayakers, fishermen, and locals.
