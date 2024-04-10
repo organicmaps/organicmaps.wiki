@@ -192,6 +192,8 @@
 <img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/clear/style-clear/symbols/equestrian-m.svg" title="sport=equestrian"/> 
 <img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/clear/style-clear/symbols/golf-m.svg" title="sport=golf &#10;leisure=golf_course"/> 
 <img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/clear/style-clear/symbols/fitness_station-m.svg" title="leisure=fitness_station"/> 
+<img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/clear/style-clear/symbols/fitness_centre-m.svg"
+title="leisure=fitness_centre"/> 
 <img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/clear/style-clear/symbols/handball-m.svg" title="sport=handball"/> 
 <img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/clear/style-clear/symbols/hockey-m.svg" title="sport=ice_hockey &#10;sport=field_hockey"/> 
 <img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/clear/style-clear/symbols/padel-m.svg" title="sport=padel"/> 
