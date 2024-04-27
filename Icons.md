@@ -259,7 +259,7 @@ title="leisure=fitness_centre"/>
 <img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/clear/style-clear/symbols/chimney-m.svg" title="man_made=chimney"/> 
 <img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/clear/style-clear/symbols/dog_park-m.svg" title="leisure=dog_park"/> 
 <img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/clear/style-clear/symbols/dump-station-m.svg" title="amenity=sanitary_dumping_station"/> 
-<img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/clear/style-clear/symbols/elevator.svg" title="highway=elevator"/> 
+<img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/clear/style-clear/symbols/elevator-s.svg" title="highway=elevator"/> 
 <img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/clear/style-clear/symbols/gate-s.svg" title="barrier=entrance &#10;barrier=gate &#10;barrier=kissing_gate"/> 
 <img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/clear/style-clear/symbols/cycle_barrier-s.svg" title="barrier=cycle_barrier"/> 
 <img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/clear/style-clear/symbols/guidepost.svg" title="tourism=information + information=guidepost"/> 
