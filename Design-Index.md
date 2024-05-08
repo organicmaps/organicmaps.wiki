@@ -3,7 +3,7 @@ Frequent contributors use a variety of tools outside of GitHub to collaborate. H
 Tool| Name & Link | Access | Status
 -- | -- | -- | --
 Figma|[Primary](https://www.figma.com/file/7TnH4biaVjEcwfgsXPoaQn/ASO-OMAPS?type=design&mode=design&t=eBwYxIQId2Te0Nzw-0)|Permission required|
-Figma|[App Features](https://www.figma.com/file/nYquGx60mBM3QQXBEce44A/OM-App-Features)|Permission required|
+Figma|[App Features](https://www.figma.com/file/nYquGx60mBM3QQXBEce44A/OM-App-Features)|Public view|
 Figma|[About Page](https://www.figma.com/file/dcIPOYtb5LVwpMtfS67myA/OM-App---About-Page)|Permission required|
 Figma|[Place Page](https://www.figma.com/file/4IJ7QbJ207Z66OQTXRuBlF)|Permission required|
 Figma|[Icons](https://www.figma.com/file/n2m11UyvO98ipgQBtGLaYm/Organic-Maps-Icons?type=design&node-id=490%3A2&mode=design&t=d4WiTmASWQesItnB-1)|Public view|
