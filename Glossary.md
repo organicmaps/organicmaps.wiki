@@ -3,6 +3,7 @@
 |---------|--------------------|-----------------------------------------------------------------|------------------------|
 | | Bookmark | A place that has been saved.
 | | Category | A classification that is added to each place, ex. Restaurant, Grocery Store, Clothes Shop.
+| OM | Organic Maps | Community-driven map navigation app.
 | OSM | OpenStreetMap | The map system that is used by Organic Maps, with data added by many contributors.
 | | Place | An area that is identified by a specific point on the map. | POI
 | PP      | Place Page         | The page that displays information about a Place.  |                        |
