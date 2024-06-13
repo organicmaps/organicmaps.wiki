@@ -1,0 +1,37 @@
+
+> [!TIP]
+> [Terms Glossary](https://github.com/organicmaps/organicmaps/wiki/Glossary)
+
+
+### Design
+
+[Colors](https://github.com/organicmaps/organicmaps/wiki/Colors)
+
+[Icons](https://github.com/organicmaps/organicmaps/wiki/Icons)
+
+[Icons: dark vs. night and size comparison](https://github.com/organicmaps/organicmaps/wiki/Icons:-dark-vs.-night-and-size-comparison)
+
+[UI Designs](https://github.com/organicmaps/organicmaps/wiki/Design-Index)
+
+
+### Engineering
+[Installing Organic Maps from GitHub using Obtanium](https://github.com/organicmaps/organicmaps/wiki/Installing-Organic-Maps-from-GitHub-using-Obtanium)
+
+
+### Product
+[UX User Journeys](https://github.com/organicmaps/organicmaps/wiki/UX-User-Journeys)
+
+
+### Projects
+
+GSoC - Google Summer of Code
+
+   [GSoC 2022 ideas](https://github.com/organicmaps/organicmaps/wiki/GSoC-2022-ideas)
+
+   [GSoC 2023 ideas](https://github.com/organicmaps/organicmaps/wiki/GSoC-2023-ideas)
+
+   [GSoC 2024 ideas](https://github.com/organicmaps/organicmaps/wiki/GSoC-2024-ideas)
+
+   [Google Season of Docs 2024 Ideas](https://github.com/organicmaps/organicmaps/wiki/Google-Season-of-Docs-2024-Ideas)
+
+[Project Management](https://github.com/organicmaps/organicmaps/wiki/Project-Management)
