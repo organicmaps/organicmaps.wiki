@@ -22,7 +22,7 @@
 <dl>
 <dd>
 
-[Build Process](https://github.com/organicmaps/organicmaps/wiki/Build)
+[Build Process](https://github.com/organicmaps/organicmaps/wiki/Build-Process)
 
 [Installing Organic Maps from GitHub using Obtanium](https://github.com/organicmaps/organicmaps/wiki/Installing-Organic-Maps-from-GitHub-using-Obtanium)
 </dd>
