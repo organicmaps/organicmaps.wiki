@@ -4,6 +4,8 @@
 
 
 ### Design
+<dl>
+<dd>
 
 [Colors](https://github.com/organicmaps/organicmaps/wiki/Colors)
 
@@ -13,16 +15,28 @@
 
 [UI Designs](https://github.com/organicmaps/organicmaps/wiki/Design-Index)
 
+</dd>
+</dl>
 
 ### Engineering
-[Installing Organic Maps from GitHub using Obtanium](https://github.com/organicmaps/organicmaps/wiki/Installing-Organic-Maps-from-GitHub-using-Obtanium)
+<dl>
+<dd>
 
+[Installing Organic Maps from GitHub using Obtanium](https://github.com/organicmaps/organicmaps/wiki/Installing-Organic-Maps-from-GitHub-using-Obtanium)
+</dd>
+</dl>
 
 ### Product
-[UX User Journeys](https://github.com/organicmaps/organicmaps/wiki/UX-User-Journeys)
+<dl>
+<dd>
 
+[UX User Journeys](https://github.com/organicmaps/organicmaps/wiki/UX-User-Journeys)
+</dd>
+</dl>
 
 ### Projects
+<dl>
+<dd>
 
 GSoC - Google Summer of Code
 
@@ -35,3 +49,6 @@ GSoC - Google Summer of Code
    [Google Season of Docs 2024 Ideas](https://github.com/organicmaps/organicmaps/wiki/Google-Season-of-Docs-2024-Ideas)
 
 [Project Management](https://github.com/organicmaps/organicmaps/wiki/Project-Management)
+
+<dl>
+<dd>
