@@ -22,6 +22,8 @@
 <dl>
 <dd>
 
+[Build](https://github.com/organicmaps/organicmaps/wiki/Build)
+
 [Installing Organic Maps from GitHub using Obtanium](https://github.com/organicmaps/organicmaps/wiki/Installing-Organic-Maps-from-GitHub-using-Obtanium)
 </dd>
 </dl>
