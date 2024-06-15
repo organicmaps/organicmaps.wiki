@@ -1,4 +1,6 @@
 
+See `docs/INSTALL.md`
+
 ### Linux
 
 Disabling unity builds and reducing threads should help to build the project.
