@@ -1,20 +1,23 @@
 # UI icons
 
-## Design language
+## Visual language
 
-Historically Organic Maps app uses Material icons and similar designs for both on Android and iOS. While being native to one platform and easily available, they are stylistically questionable at their best and foreign-looking at their worst. 
+Historically Organic Maps app used Material and similar designs for both Android and iOS. While being native to one platform and easily available, these icons could be stylistically questionable at their best and weird or foreign-looking at their worst. 
 
-To provide a consistent and platform-neutral look, this icon guideline was prepared. All UI icons must conform to it. 
+To provide a consistent signature Organic Maps look, this icon guideline was prepared. All UI icons must conform to it. 
 
 * Icons are SVG files of 24px × 24px size.
-* They use transparent background and black color, so they can dynamically recolored in the app. 
-* Since Organic Maps strives to support older devices with mdpi screens, all shapes must be aligned on a pixel grid to achieve sharp look. 
-* Similar to Material, icons consist outlined shapes drawn with 2px strokes.
+* They use transparent background and black color, so they can be dynamically colored in the app. 
+* Organic Maps strives to support older devices with lower resolution screens, so all shapes must be aligned on a pixel grid to achieve sharp look. 
+* Similar to Material, icons consist of outlined shapes drawn with 2px strokes.
 * In contrast to Material, rounded shapes are always preferred to sharp angles.
+* There are no hard requirements on margins, the overall visual balance is a priority.
 
-In general, this means that for some cases [rounded Material Icons](https://fonts.google.com/icons?icon.set=Material+Icons&icon.style=Rounded) or [rounded Material Symbols](https://fonts.google.com/icons?icon.set=Material+Symbols&icon.style=Rounded) are a good starting point. If desired metaphors are not discovered there, an [Iconify search tool](https://icon-sets.iconify.design/?palette=false&grid=24) with 24px grid filter could also help.
+In general, this means that for some cases [rounded Material Icons](https://fonts.google.com/icons?icon.set=Material+Icons&icon.style=Rounded) or [rounded Material Symbols](https://fonts.google.com/icons?icon.set=Material+Symbols&icon.style=Rounded) are a good starting point. 
 
-Nevertheless many real use cases require drawing an icon from scratch. 
+If desired metaphors are not discovered there, an [Iconify search tool](https://icon-sets.iconify.design/?palette=false&grid=24) with 24px grid filter could also help.
+
+Nevertheless many real use cases require drawing an icon from scratch, or at least tweaking an existing one. 
 
 ## Technical tips
 
@@ -25,7 +28,7 @@ For drawing icons, Inkscape is the recommended open source vector image editor.
     * Set up Width and Height to be 24px each.
     * In a Grids tab, add a new rectangular grid with 1 px X/Y spacing.
 * When designing an icon…
-    * Use grid-snapping to keep pixel-perfect design.
+    * Use grid snapping to achieve pixel-perfect design.
     * Prefer simpler shapes, but do not be afraid of curved lines.
     * Since 2px strokes are used, spacing between shapes should not be less than 2px too.
     * When rounding corners, keep the visual width of the shape constant.
@@ -34,7 +37,7 @@ For drawing icons, Inkscape is the recommended open source vector image editor.
 
 ## Samples
 
-These icons were drawn to be used on iOS. They conform to this guideline. 
+These icons conform to this guideline. They are already in use on both iOS and Android.
 
 ![1-faq](https://github.com/organicmaps/organicmaps/assets/11754264/3a229f9b-d20f-4bd4-b836-911032ca95ab)
 ![2-mail](https://github.com/organicmaps/organicmaps/assets/11754264/23b8d006-c21d-4685-a2d3-6c2475d06062)
@@ -49,3 +52,4 @@ These icons were drawn to be used on iOS. They conform to this guideline.
 ![3-import](https://github.com/organicmaps/organicmaps/assets/11754264/227501b7-5dba-4cb4-a8a9-2fa8eca372b0)
 ![check-empty](https://github.com/organicmaps/organicmaps/assets/11754264/18a73e47-b874-4909-b270-509432f081e9)
 ![check-fill](https://github.com/organicmaps/organicmaps/assets/11754264/c9858c4c-1d50-45c7-b22b-0915bd5db5c6)
+
