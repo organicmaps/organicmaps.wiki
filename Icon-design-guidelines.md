@@ -2,18 +2,23 @@
 
 ## Visual language
 
-Historically Organic Maps app used Material and similar designs for both Android and iOS. While being native to one platform and easily available, these icons could be stylistically questionable at their best and weird or foreign-looking at their worst. 
+Historically Organic Maps app used Material and Material-inspired icon designs for both Android and iOS. While being native to one platform and easily available, these icons could be stylistically questionable at their best and weird or foreign-looking at their worst. 
 
 To provide a consistent signature Organic Maps look, this icon guideline was prepared. All UI icons must conform to it. 
 
 * Icons are SVG files of 24px × 24px size.
-* They use transparent background and black color, so they can be dynamically colored in the app. 
-* Organic Maps strives to support older devices with lower resolution screens, so all shapes must be aligned on a pixel grid to achieve sharp look. 
+* They use transparent background and black color. 
+* All shapes must be aligned on a pixel grid to achieve sharp look. 
 * Similar to Material, icons consist of outlined shapes drawn with 2px strokes.
 * In contrast to Material, rounded shapes are always preferred to sharp angles.
+* Because of 2px strokes, spacing between shapes should be at least than 2px.
 * There are no hard requirements on margins, the overall visual balance is a priority.
 
-In general, this means that for some cases [rounded Material Icons](https://fonts.google.com/icons?icon.set=Material+Icons&icon.style=Rounded) or [rounded Material Symbols](https://fonts.google.com/icons?icon.set=Material+Symbols&icon.style=Rounded) are a good starting point. 
+> Pixel grid alignment is very important, because Organic Maps strives to support older devices with lower resolution screens (mdpi), and icons should be crisp.
+>
+> Consistent 2px stroke width, open forms, and sufficient spacing ensure icon legibility for all sizes. 
+
+In general, these requirements make sure that for some cases [rounded Material Icons](https://fonts.google.com/icons?icon.set=Material+Icons&icon.style=Rounded) or [rounded Material Symbols](https://fonts.google.com/icons?icon.set=Material+Symbols&icon.style=Rounded) are a good starting point. 
 
 If desired metaphors are not discovered there, an [Iconify search tool](https://icon-sets.iconify.design/?palette=false&grid=24) with 24px grid filter could also help.
 
@@ -30,7 +35,6 @@ For drawing icons, Inkscape is the recommended open source vector image editor.
 * When designing an icon…
     * Use grid snapping to achieve pixel-perfect design.
     * Prefer simpler shapes, but do not be afraid of curved lines.
-    * Since 2px strokes are used, spacing between shapes should not be less than 2px too.
     * When rounding corners, keep the visual width of the shape constant.
 * To check the result, export a few PNGs: 24×24 (mdpi), 36×36 (hdpi), and 48×24 (xhdpi).
 * When preparing an SVG to a developer, optimize it using https://svgomg.net or similar tools.
