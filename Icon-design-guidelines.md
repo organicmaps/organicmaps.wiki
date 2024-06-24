@@ -36,7 +36,7 @@ For drawing icons, Inkscape is the recommended open source vector image editor.
     * Use grid snapping to achieve pixel-perfect design.
     * Prefer simpler shapes, but do not be afraid of curved lines.
     * When rounding corners, keep the visual width of the shape constant.
-* To check the result, export a few PNGs: 24×24 (mdpi), 36×36 (hdpi), and 48×24 (xhdpi).
+* To check the result, export a few PNGs: 24×24 (mdpi), 36×36 (hdpi), and 48×48 (xhdpi).
 * When preparing an SVG to a developer, optimize it using https://svgomg.net or similar tools.
 
 ## Samples
@@ -57,3 +57,22 @@ These icons conform to this guideline. They are already in use on both iOS and A
 ![check-empty](https://github.com/organicmaps/organicmaps/assets/11754264/18a73e47-b874-4909-b270-509432f081e9)
 ![check-fill](https://github.com/organicmaps/organicmaps/assets/11754264/c9858c4c-1d50-45c7-b22b-0915bd5db5c6)
 
+# Map icons
+
+## Visual language
+
+Historically Organic Maps uses round icons for businesses and similar POIs, square icons for transport infrastructure, and doesn't use background for smaller features and natural objects. See https://github.com/organicmaps/organicmaps/wiki/Icons 
+
+Dark mode icons are derived from light mode icons by changing them in several ways depending on original design. Check discussion in [#7195](https://github.com/organicmaps/organicmaps/issues/7268) and see https://github.com/organicmaps/organicmaps/wiki/Icons:-dark-vs.-night-and-size-comparison 
+
+## Technical tips
+
+For drawing icons, Inkscape is the recommended open source vector image editor. 
+
+* When creating a new icon, start with redrawing one of the existing images.
+* Be careful with the outline shape, rounded corners, and other conventions.
+* The width and height is generally 18px, but in some cases smaller images are OK.
+* Filled shapes are preferred, since outlines aren't legible in small sizes. 
+* Color is of great importance, use existing conventions for light and dark.
+* Pixel grid is still helpful, even if perfect alignment is not achievable. 
+* Check legibility by exporting PNGs at 1x (mdpi), 1.5x (hdpi), 2x (xhdpi).
