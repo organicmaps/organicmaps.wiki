@@ -43,6 +43,7 @@ For drawing icons, Inkscape is the recommended open source vector image editor.
 
 These icons conform to this guideline. They are already in use on both iOS and Android.
 
+![1-open-in](https://github.com/organicmaps/organicmaps/assets/11754264/50a72370-0761-40ec-9892-982c668fcfea)
 ![1-faq](https://github.com/organicmaps/organicmaps/assets/11754264/3a229f9b-d20f-4bd4-b836-911032ca95ab)
 ![2-mail](https://github.com/organicmaps/organicmaps/assets/11754264/23b8d006-c21d-4685-a2d3-6c2475d06062)
 ![3-error](https://github.com/organicmaps/organicmaps/assets/11754264/d0944622-2598-41c5-a167-02f7de687518)
@@ -54,7 +55,6 @@ These icons conform to this guideline. They are already in use on both iOS and A
 ![1-plus](https://github.com/organicmaps/organicmaps/assets/11754264/8a05fa8e-c080-422c-b635-564271ec376a)
 ![3-export](https://github.com/organicmaps/organicmaps/assets/11754264/61c382d1-9e3e-41c9-8d70-f084dda81405)
 ![3-import](https://github.com/organicmaps/organicmaps/assets/11754264/227501b7-5dba-4cb4-a8a9-2fa8eca372b0)
-![1-open-in](https://github.com/organicmaps/organicmaps/assets/11754264/50a72370-0761-40ec-9892-982c668fcfea)
 ![check-empty](https://github.com/organicmaps/organicmaps/assets/11754264/18a73e47-b874-4909-b270-509432f081e9)
 ![check-fill](https://github.com/organicmaps/organicmaps/assets/11754264/c9858c4c-1d50-45c7-b22b-0915bd5db5c6)
 
