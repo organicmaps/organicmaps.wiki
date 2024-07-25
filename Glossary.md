@@ -13,7 +13,7 @@
 | Point of Interest | POI     | An area that is identified by a specific point on the map which may interesting visit. | Place |
 | Route             |         | A pre-defined navigation plan that includes a starting location, an end location and may include stops along the way. |                
 | Route Planning    |         | Creating a route.
-|Text-To-Speech | TTP | 
+|Text-To-Speech | TTS | 
 | Track             |         | Detailed recording of the path traveled, made of GPS points collected by a device while physically traveling a path. |
 
 
