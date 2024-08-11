@@ -7,11 +7,13 @@
 <dl>
 <dd>
 
-[Colors](https://github.com/organicmaps/organicmaps/wiki/Colors)
+[Icon design guidelines](https://github.com/organicmaps/organicmaps/wiki/Icon-design-guidelines)
 
 [Icons](https://github.com/organicmaps/organicmaps/wiki/Icons)
 
 [Icons: dark vs. night and size comparison](https://github.com/organicmaps/organicmaps/wiki/Icons:-dark-vs.-night-and-size-comparison)
+
+[Colors](https://github.com/organicmaps/organicmaps/wiki/Colors)
 
 [UI Designs](https://github.com/organicmaps/organicmaps/wiki/Design-Index)
 
