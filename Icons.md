@@ -302,6 +302,7 @@ title="leisure=fitness_centre"/>
 <img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/default/light/symbols/fountain-m.svg" title="amenity=fountain"/> 
 <img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/default/light/symbols/geyser-m.svg" title="natural=geyser"/> 
 <img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/default/light/symbols/waterfall-m.svg" title="waterway=waterfall"/> 
+<img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/default/light/symbols/ford-m.svg" title="highway=ford"/> 
 <img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/default/light/symbols/defibrillator-m.svg" title="emergency=defibrillator"/> 
 <img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/default/light/symbols/emergency-phone-m.svg" title="emergency=phone"/> 
 <img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/default/light/symbols/firehydrant-m.svg" title="emergency=fire_hydrant"/> 
