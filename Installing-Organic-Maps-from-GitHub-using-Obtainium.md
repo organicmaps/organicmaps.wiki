@@ -7,17 +7,17 @@
 
 https://github.com/organicmaps/organicmaps/assets/1799054/e3dce2fa-a435-4023-99be-a4f768afc41f
 
-Install Obtanium from [GitHub Releases page](https://github.com/ImranR98/Obtainium/releases). 
+Install Obtainium from [GitHub Releases page](https://github.com/ImranR98/Obtainium/releases). 
 
 **[Click here to download APK](https://github.com/ImranR98/Obtainium/releases/latest/download/app-release.apk)**
 
-Open Obtanium and click "Add App":
+Open Obtainium and click "Add App":
 
 <img src="https://github.com/organicmaps/organicmaps/assets/1799054/b33ea3d9-b00e-47ef-a748-987136dc98c0" width="350px">
 
 Type `organic maps` in the search box:
 
-<img src="https://github.com/organicmaps/organicmaps/assets/1799054/6afe71d2-a944-42a8-b598-ad0889db959c" width="350px" alt="Search for 'organic maps' in Obtanium">
+<img src="https://github.com/organicmaps/organicmaps/assets/1799054/6afe71d2-a944-42a8-b598-ad0889db959c" width="350px" alt="Search for 'organic maps' in Obtainium">
 
 Keep only **GitHub** source:
 
@@ -31,19 +31,19 @@ Press *Add**:
 
 <img src="https://github.com/organicmaps/organicmaps/assets/1799054/6dbad4b4-d669-4ddb-b759-fec1d47ce8d9" width="350px" alt="Add button">
 
-Congratulation! Organic Maps app has been added to Obtanium app:
+Congratulation! Organic Maps app has been added to Obtainium app:
 
 <img src="https://github.com/organicmaps/organicmaps/assets/1799054/cf154e49-e00f-4f12-831e-7d1ea4c3850e" width="350px" alt="Organic Maps added">
 
 Click "Install":
 
-<img src="https://github.com/organicmaps/organicmaps/assets/1799054/7fb89020-409e-4f28-8776-1030329cf5ce" width="350px" alt="Install Organic Maps via Obtanium">
+<img src="https://github.com/organicmaps/organicmaps/assets/1799054/7fb89020-409e-4f28-8776-1030329cf5ce" width="350px" alt="Install Organic Maps via Obtainium">
 
-Allow Obtanium to install new packages in the system settings:
+Allow Obtainium to install new packages in the system settings:
 
-<img src="https://github.com/organicmaps/organicmaps/assets/1799054/342d92e0-0538-4d1b-a3dd-c56f0fa47c23" width="350px" alt="Allow Unknown sources for Obtanium">
+<img src="https://github.com/organicmaps/organicmaps/assets/1799054/342d92e0-0538-4d1b-a3dd-c56f0fa47c23" width="350px" alt="Allow Unknown sources for Obtainium">
 
-Obtanium will check for updates and show the release notes:
+Obtainium will check for updates and show the release notes:
 
 <img src="https://github.com/organicmaps/organicmaps/assets/1799054/a51acf45-0736-4f56-a9c0-e8fd71049c2d" width="350px" alt="The release notes for Organic Maps">
 
