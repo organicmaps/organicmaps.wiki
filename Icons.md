@@ -35,7 +35,7 @@
 <img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/default/light/symbols/grocery-m.svg" title="shop=supermarket"/> 
 <img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/default/light/symbols/convenience-m.svg" title="shop=convenience &#10;shop=deli &#10;shop=farm &#10;shop=grocery &#10;shop=health_food"/> 
 <img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/default/light/symbols/hairdresser-m.svg" title="shop=hairdresser"/> 
-<img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/default/light/symbols/hand-m.svg" title="craft=* &#10;shop=tattoo"/> 
+<img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/default/light/symbols/craft-m.svg" title="craft=* &#10;shop=tattoo"/> 
 <img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/default/light/symbols/interior_decoration-m.svg" title="shop=interior_decoration"/> 
 <img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/default/light/symbols/internet_cafe-m.svg" title="amenity=internet_cafe"/> 
 <img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/default/light/symbols/jewelry-m.svg" title="shop=jewelry"/> 
@@ -260,7 +260,7 @@ title="leisure=fitness_centre"/>
 <img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/default/light/symbols/dog_park-m.svg" title="leisure=dog_park"/> 
 <img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/default/light/symbols/dump-station-m.svg" title="amenity=sanitary_dumping_station"/> 
 <img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/default/light/symbols/elevator-s.svg" title="highway=elevator"/> 
-<img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/default/light/symbols/gate-s.svg" title="barrier=entrance &#10;barrier=gate &#10;barrier=kissing_gate"/> 
+<img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/default/light/symbols/gate-s.svg" title="barrier=gate &#10;barrier=kissing_gate"/> 
 <img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/default/light/symbols/cycle_barrier-s.svg" title="barrier=cycle_barrier"/> 
 <img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/default/light/symbols/guidepost.svg" title="tourism=information + information=guidepost"/> 
 <img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/default/light/symbols/hunting-tower-m.svg" title="amenity=hunting_stand"/> 
@@ -288,9 +288,11 @@ title="leisure=fitness_centre"/>
 <img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/default/light/symbols/volcano-m.svg" title="natural=volcano"/> 
 <img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/default/light/symbols/waste-basket-m.svg" title="landuse=landfill &#10;amenity=waste_disposal"/>  
 <img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/default/light/symbols/windmill-m.svg" title="man_made=windmill"/> 
+<img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/default/light/symbols/entrance-barrier-s.svg" title="barrier=entrance"/> 
 <img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/default/light/symbols/entrance-s.svg" title="entrance=* &#10;amenity=loading_dock"/> 
-<img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/default/light/symbols/main_entrance-s.svg" title="entrance=main"/> 
-<img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/default/light/symbols/exit-s.svg" title="entrance=exit"/> 
+<img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/default/light/symbols/entrance-main-s.svg" title="entrance=main"/> 
+<img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/default/light/symbols/entrance-exit-s.svg" title="entrance=exit"/> 
+<img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/default/light/symbols/entrance-emergency-s.svg" title="emergency=emergency_ward_entrance"/>
 <img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/default/light/symbols/outdoor_seating-m.svg" title="leisure=outdoor_seating"/> 
 <img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/default/light/symbols/compressed_air-m.svg" title="amenity=compressed_air"/> 
 <img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/default/light/symbols/garden-m.svg" title="leisure=garden"/> 
