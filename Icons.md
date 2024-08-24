@@ -326,7 +326,7 @@ title="leisure=fitness_centre"/>
 <img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/default/light/symbols/laundry-m.svg" title="shop=laundry"/>
 <img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/default/light/symbols/dry_cleaning-m.svg" title="shop=dry_cleaning"/> 
 <img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/default/light/symbols/lawyer-m.svg" title="office=lawyer"/> 
-<img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/default/light/symbols/mail-m.svg" title="amenity=post_office &#10;amenity=parcel_locker"/> 
+<img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/default/light/symbols/mail-m.svg" title="amenity=post_office"/> 
 <img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/default/light/symbols/military-m.svg" title="landuse=military"/> 
 <img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/default/light/symbols/office-m.svg" title="office=*"/> 
 <img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/default/light/symbols/police-m.svg" title="amenity=police"/> 
