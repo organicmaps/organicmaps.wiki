@@ -314,7 +314,6 @@ title="leisure=fitness_centre"/>
 ## Other
 
 <img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/default/light/symbols/beach-m.svg" title="leisure=beach_resort"/> 
-<img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/default/light/symbols/fitness_centre-m.svg" title="leisure=fitness_centre"/>
 <img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/default/light/symbols/airport_gate-m.svg" title="aeroway=gate"/> 
 <img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/default/light/symbols/atm-m.svg" title="amenity=atm"/> 
 <img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/default/light/symbols/bank-m.svg" title="amenity=bank &#10;shop=money_lender"/> 
