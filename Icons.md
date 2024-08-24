@@ -273,7 +273,7 @@ title="leisure=fitness_centre"/>
 <img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/default/light/symbols/parcel_locker-m.svg" title="amenity=parcel_locker"/> 
 <img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/default/light/symbols/peakt-m.svg" title="natural=peak &#10;natural=rock"/> 
 <img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/default/light/symbols/picnic-m.svg" title="tourism=picnic_site &#10;highway=rest_area"/> 
-<img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/default/light/symbols/phone-m.svg" title="amenity=telephone &#10;emergency=phone"/> 
+<img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/default/light/symbols/phone-m.svg" title="amenity=telephone"/> 
 <img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/default/light/symbols/playground-m.svg" title="leisure=playground"/> 
 <img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/default/light/symbols/postbox-m.svg" title="amenity=post_box"/> 
 <img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/default/light/symbols/power-m.svg" title="power=station &#10;power=substation"/> 
