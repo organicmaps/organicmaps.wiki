@@ -280,6 +280,7 @@ title="leisure=fitness_centre"/>
 <img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/default/light/symbols/railway-crossing-m.svg" title="railway=level_crossing"/> 
 <img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/default/light/symbols/recycling-m.svg" title="amenity=recycling &#10;amenity=waste_transfer_station"/> 
 <img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/default/light/symbols/shelter-m.svg" title="amenity=shelter"/> 
+<img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/default/light/symbols/shelter-public_transport-m.svg" title="amenity=shelter + shelter_type=public_transport"/> 
 <img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/default/light/symbols/shower-m.svg" title="amenity=shower"/> 
 <img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/default/light/symbols/storage-tank.svg" title="man_made=silo &#10;man_made=storage_tank"/> 
 <img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/default/light/symbols/survey_point-m.svg" title="man_made=survey_point"/> 
