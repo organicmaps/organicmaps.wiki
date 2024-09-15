@@ -32,7 +32,7 @@
 <img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/default/light/symbols/garden_center-m.svg" title="shop=garden_centre"/> 
 <img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/default/light/symbols/gift-m.svg" title="shop=gift"/> 
 <img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/default/light/symbols/greengrocer-m.svg" title="shop=greengrocer"/> 
-<img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/default/light/symbols/grocery-m.svg" title="shop=supermarket"/> 
+<img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/default/light/symbols/supermarket-m.svg" title="shop=supermarket"/> 
 <img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/default/light/symbols/convenience-m.svg" title="shop=convenience &#10;shop=deli &#10;shop=farm &#10;shop=grocery &#10;shop=health_food"/> 
 <img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/default/light/symbols/hairdresser-m.svg" title="shop=hairdresser"/> 
 <img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/default/light/symbols/craft-m.svg" title="craft=* &#10;shop=tattoo"/> 
@@ -64,7 +64,7 @@
 <img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/default/light/symbols/shop-m.svg" title="shop=*"/> 
 <img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/default/light/symbols/sports-m.svg" title="shop=sports"/> 
 <img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/default/light/symbols/stationery_shop-m.svg" title="shop=stationery"/> 
-<img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/default/light/symbols/sweets-m.svg" title="shop=confectionery &#10;shop=chocolate &#10;craft=confectionery"/> 
+<img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/default/light/symbols/confectionery-m.svg" title="shop=confectionery &#10;shop=chocolate &#10;craft=confectionery"/> 
 <img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/default/light/symbols/ticket-shop-m.svg" title="shop=ticket"/> 
 <img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/default/light/symbols/toys-m.svg" title="shop=toys"/> 
 <img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/default/light/symbols/video-games-m.svg" title="shop=video_games"/> 
@@ -82,7 +82,7 @@
 
 <img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/default/light/symbols/nightclub-m.svg" title="amenity=nightclub"/> 
 <img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/default/light/symbols/bar-m.svg" title="amenity=bar"/> 
-<img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/default/light/symbols/beer-m.svg" title="amenity=pub &#10;amenity=biergarten"/> 
+<img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/default/light/symbols/pub-m.svg" title="amenity=pub &#10;amenity=biergarten"/> 
 <img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/default/light/symbols/cafe-m.svg" title="amenity=cafe"/> 
 <img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/default/light/symbols/fastfood-m.svg" title="amenity=fast_food &#10;amenity=food_court"/> 
 <img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/default/light/symbols/restaurant-m.svg" title="amenity=restaurant"/> 
