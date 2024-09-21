@@ -198,7 +198,7 @@ title="leisure=fitness_centre"/>
 <img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/default/light/symbols/hockey-m.svg" title="sport=ice_hockey &#10;sport=field_hockey"/> 
 <img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/default/light/symbols/padel-m.svg" title="sport=padel"/> 
 <img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/default/light/symbols/pelota-m.svg" title="sport=pelota"/> 
-<img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/default/light/symbols/pitch-m.svg" title="sport=* &#10;leisure=pitch &#10;leisure=ice_rink &#10;leisure=sports_centre"/> 
+<img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/default/light/symbols/pitch-m.svg" title="sport=* &#10;leisure=pitch &#10;leisure=ice_rink &#10;leisure=sports_centre &#10;leisure=sports_hall"/> 
 <img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/default/light/symbols/skateboard-m.svg" title="sport=skateboard"/> 
 <img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/default/light/symbols/skiing-m.svg" title="sport=skiing"/> 
 <img src="https://raw.githubusercontent.com/organicmaps/organicmaps/master/data/styles/default/light/symbols/soccer-m.svg" title="sport=soccer &#10;sport=futsal"/> 
