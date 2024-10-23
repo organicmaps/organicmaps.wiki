@@ -14,5 +14,6 @@ Figma|[Navigation](https://www.figma.com/file/xvyX3Op0gsWyYkMMhOSWK9/OM-navigati
 Figma|[Android Bookmarks & Tracks](https://www.figma.com/file/xrgJAfVqw0HNkPiLmE3TXF/OM-Android-Bookmarks-%2526-Tracks)|Public view|
 Figma|[Website Redesign 2.0](https://www.figma.com/file/i4sYqqho8jruMu5sFFmRXd/Website-Redesign-2.0?type=design&node-id=0%3A1&mode=design&t=GqlFgMI5Y045IUuY-1)|Public view|
 Figma|[Website Redesign](https://www.figma.com/file/oNEntnxkOIA0DrsTL1dRpD/Organic-Maps?type=design&node-id=0%3A1&mode=design&t=lFVTrrw5u4BXNPd6-1)|Public view|deprecated?|
+Figma|[In-App Donations](https://www.figma.com/file/0DRA7RWLYNeH1zomKCR7ei)|Permission required|
 Google Drive|[Design Folder](https://drive.google.com/drive/folders/1qZ1FtmBXSne6jyon--eLY3lofUL8WmXi)|Permission required|
 Google Sheet|[Icon Origin List](https://docs.google.com/spreadsheets/d/1trliZW_VhaQ05h335NopBuIXhcRkvE7e)|Permission required| Currently out of sync
