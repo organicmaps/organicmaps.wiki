@@ -12,6 +12,7 @@ Figma|[Route Planning](https://www.figma.com/file/u9l4ytCVy3UFIyniAJLAy5)|Permis
 Figma|[Downloads](https://www.figma.com/file/XVyP362pKaBtqEcyyTbsIJ)|Permission required|
 Figma|[Navigation](https://www.figma.com/file/xvyX3Op0gsWyYkMMhOSWK9/OM-navigation?type=design&mode=design&t=Qci4RP6FhL1KDXmB-0)|Permission required|
 Figma|[Android Bookmarks & Tracks](https://www.figma.com/file/xrgJAfVqw0HNkPiLmE3TXF/OM-Android-Bookmarks-%2526-Tracks)|Public view|
+Figma|[Track Recording](https://www.figma.com/design/5R5LmdM6L4GyfWjSrtlFqZ/OM-Track-Recoding-by-KK)|Public view|
 Figma|[Website Redesign 2.0](https://www.figma.com/file/i4sYqqho8jruMu5sFFmRXd/Website-Redesign-2.0?type=design&node-id=0%3A1&mode=design&t=GqlFgMI5Y045IUuY-1)|Public view|
 Figma|[Website Redesign](https://www.figma.com/file/oNEntnxkOIA0DrsTL1dRpD/Organic-Maps?type=design&node-id=0%3A1&mode=design&t=lFVTrrw5u4BXNPd6-1)|Public view|deprecated?|
 Figma|[In-App Donations](https://www.figma.com/file/0DRA7RWLYNeH1zomKCR7ei)|Permission required|
