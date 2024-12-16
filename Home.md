@@ -15,7 +15,7 @@
 
 [Colors](https://github.com/organicmaps/organicmaps/wiki/Colors)
 
-[UI Designs](https://github.com/organicmaps/organicmaps/wiki/Design-Index)
+[UI/UX Designs](https://github.com/organicmaps/organicmaps/wiki/Design-Index)
 
 </dd>
 </dl>
