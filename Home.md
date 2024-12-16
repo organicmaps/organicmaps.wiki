@@ -11,7 +11,7 @@
 
 [Icons](https://github.com/organicmaps/organicmaps/wiki/Icons)
 
-[Icons: dark vs. night and size comparison](https://github.com/organicmaps/organicmaps/wiki/Icons:-dark-vs.-night-and-size-comparison)
+[Icons: dark vs. night and size comparison](https://github.com/organicmaps/organicmaps/wiki/Icons:-light-vs.-dark-and-size-comparison)
 
 [Colors](https://github.com/organicmaps/organicmaps/wiki/Colors)
 
