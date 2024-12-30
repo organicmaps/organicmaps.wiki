@@ -42,6 +42,10 @@
 <dl>
 <dd>
 
+[FAQ](https://github.com/organicmaps/organicmaps/wiki/UX-User-Journeys)
+</dd>
+</dl>
+
 ### Projects
 <dl>
 <dd>
