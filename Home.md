@@ -42,7 +42,7 @@
 <dl>
 <dd>
 
-[FAQ](https://github.com/organicmaps/organicmaps/wiki/UX-User-Journeys)
+[FAQ](https://docs.google.com/document/d/1A5B_brDnL3grv7Q7LUOkzNu47uYu1bWV9KyQ1WXEyzI/edit?usp=sharing)
 </dd>
 </dl>
 
