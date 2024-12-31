@@ -1,6 +1,6 @@
 ## Opening Hours Parser Revamp
 
-Address all issues related to parsing of "opening hours" frOm OSM.
+Address all issues related to parsing of "opening hours" from OSM.
 
 **References:**
 
