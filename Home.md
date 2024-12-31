@@ -52,13 +52,15 @@
 
 GSoC - Google Summer of Code
 
-   [GSoC 2022 ideas](https://github.com/organicmaps/organicmaps/wiki/GSoC-2022-ideas)
-
-   [GSoC 2023 ideas](https://github.com/organicmaps/organicmaps/wiki/GSoC-2023-ideas)
+   [GSoC 2025 ideas](https://github.com/organicmaps/organicmaps/wiki/GSoC-2025-ideas)
 
    [GSoC 2024 ideas](https://github.com/organicmaps/organicmaps/wiki/GSoC-2024-ideas)
 
    [Google Season of Docs 2024 Ideas](https://github.com/organicmaps/organicmaps/wiki/Google-Season-of-Docs-2024-Ideas)
+
+   [GSoC 2023 ideas](https://github.com/organicmaps/organicmaps/wiki/GSoC-2023-ideas)
+
+   [GSoC 2022 ideas](https://github.com/organicmaps/organicmaps/wiki/GSoC-2022-ideas)
 
 [Project Management](https://github.com/organicmaps/organicmaps/wiki/Project-Management)
 
