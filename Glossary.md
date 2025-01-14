@@ -2,7 +2,7 @@
 | Term | Acronym | Definition                                                      | Synonym                |
 |-------------------|---------|-----------------------------------------------------------------|------------------------|
 |AndroidAuto or anti-aliasing|AA|||
-| Bookmark          |         | A place that has been saved. | Favorite |
+| Bookmark          |         | A place or point of interest that has been saved. | Favorite |
 |Bounding Box|bbox|Defined rectangular region often specified by its coordinates south-west and north-east corners.
 | Category          |         | Classification that is added to each place, ex. Restaurant, Grocery Store, Clothes Shop or to a group of places, ex. a "Where to eat" search category includes cafes, pubs, bakeries, etc. |
 ||.mwm|maps.me map data file format|
