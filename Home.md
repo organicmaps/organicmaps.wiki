@@ -55,6 +55,14 @@
 </dl>
 
 
+<dl>
+<dd>
+
+[Support Process](https://github.com/organicmaps/organicmaps/wiki/Support-Process)
+</dd>
+</dl>
+
+
 ### Projects
 <dl>
 <dd>
