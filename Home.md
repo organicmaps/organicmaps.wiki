@@ -59,7 +59,7 @@
 <dl>
 <dd>
 
-GSoC - Google Summer of Code
+Google Summer of Code (GSoC)
 
    [GSoC 2025 ideas](https://github.com/organicmaps/organicmaps/wiki/GSoC-2025-ideas)
 
