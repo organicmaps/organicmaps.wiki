@@ -46,6 +46,15 @@
 </dd>
 </dl>
 
+
+<dl>
+<dd>
+
+[Social Media](https://github.com/organicmaps/organicmaps/wiki/Social-Media-Platforms)
+</dd>
+</dl>
+
+
 ### Projects
 <dl>
 <dd>
