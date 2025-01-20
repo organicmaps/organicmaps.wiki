@@ -2,7 +2,7 @@
 ## Languages
 The default response language is English, even if a person contacted in another language.  But if a person is a native speaker in a certain language, or using natural and very effective translation tools such as ChatGPT, responses can be in the original language.
 
-## Timing SLA
+## Response Time SLA
 
 
 ## Email Support
