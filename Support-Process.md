@@ -7,5 +7,5 @@ Responses to people are in English, no matter which languages a person used to c
 ## App Store Reviews
 
 
-## GitHub Issue Creation
-A critical part of support and interaction with people is to capture all feedback and requests to ensure it represents what people want, and contributes to prioritization of issues which create the most problems for people or issues which receive the most requests.
+## Feature Requests
+A critical part of support and interaction with people is to capture all feedback and requests to ensure they represents what people want.  This information contributes to prioritization of GitHub Issues which create the biggest pain points for people or Issues which receive the most requests.
