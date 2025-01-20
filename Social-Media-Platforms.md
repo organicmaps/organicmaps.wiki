@@ -11,7 +11,6 @@ Instagram - https://www.instagram.com/organicmaps.app/
 LinkedIn  https://www.instagram.com/organicmaps.app/
 
 Mastodon - https://mastodon.social/@organicmaps
-
 Fosstodon - https://fosstodon.org/@organicmaps
 
 Matrix  https://matrix.to/#/#organicmaps:matrix.org
