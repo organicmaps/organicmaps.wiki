@@ -8,14 +8,14 @@ Facebook  https://www.facebook.com/OrganicMaps/
 
 Instagram - https://www.instagram.com/organicmaps.app/
 
-LinkedIn  https://www.instagram.com/organicmaps.app/
+LinkedIn  https://www.linkedin.com/company/organic-maps
 
 Mastodon - https://mastodon.social/@organicmaps
 Fosstodon - https://fosstodon.org/@organicmaps
 
 Matrix  https://matrix.to/#/#organicmaps:matrix.org
 
-Reddit  https://matrix.to/#/#organicmaps:matrix.org
+Reddit  https://www.reddit.com/r/organicmaps/
 
 Telegram  https://t.me/organicmaps
 https://t.me/OrganicMapsApp
