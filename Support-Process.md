@@ -11,5 +11,8 @@ Chatwoot
 ## App Store Reviews
 Appfollow
 
+If a person gave 4 out of 5 stars because a feature is not yet added, this is a good example how to ask people to re-consider:
+_Hi [name]! Thank you for your feedback! We are working on adding [x feature] and greatly appreciate your suggestions. If you are generally satisfied with the app, we would appreciate it if you would consider updating your rating. It's like fuel for our machine - your support will give us energy for further development!🙏_
+
 ## Feature Requests
 A critical part of support and interaction with people is to capture all feedback and requests to ensure they represents what people want.  This information contributes to prioritization of GitHub Issues which create the biggest pain points for people or Issues which receive the most requests.
