@@ -2,7 +2,7 @@
 Organic Maps has presence on the following platforms:
 
 
-BlueSky  
+BlueSky  https://bsky.app/profile/organicmaps.bsky.social
 
 Facebook  https://www.facebook.com/OrganicMaps/
 
