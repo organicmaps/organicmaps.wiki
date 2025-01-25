@@ -39,3 +39,6 @@ https://www.youtube.com/@OrganicMaps
 
 X (Twitter)
 https://twitter.com/OrganicMapsApp/
+
+Subscribers on each platform:
+https://docs.google.com/spreadsheets/d/1hOB754WK4_5Shp0JlSIXtjjs40JE4Dtl44Zt8X3HcZI/edit?gid=0#gid=0
