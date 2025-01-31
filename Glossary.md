@@ -7,9 +7,10 @@
 | Category          |         | Classification that is added to each place, ex. Restaurant, Grocery Store, Clothes Shop or to a group of places, ex. a "Where to eat" search category includes cafes, pubs, bakeries, etc. |
 ||.mwm|maps.me map data file format|
 | Organic Maps      | OM      | Community-driven map navigation app. |
+| Location|  | A specific position on the surface of the earth |
 | Navigate|  | To travel along a planned route. |
 | OpenStreetMap     | OSM     | The map system that is used by Organic Maps, with data added by many contributors. |
-| Place             |         | An area that is identified by a specific point on the map. | POI
+| Place             |         | An area that has specific properties like type, name, etc. | POI
 | Place Page        | PP      | The page that displays information about a Place.  |                        |
 | Point of Interest | POI     | An area that is identified by a specific point on the map which may interesting visit. | Place |
 | Route             |         | A pre-defined navigation plan that includes a starting location, an end location and may include stops along the way. |                
