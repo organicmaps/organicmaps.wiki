@@ -190,16 +190,17 @@ High complexity, 350 hours
 
 ## OpenStreetMap Editor Improvements
 
-Organic Maps allows adding or editing POIs on the map even offline, and uploading all edits directly into OpenStreetMap when the connection is available again. One of the main project missions is to improve the data quality in OpenStreetMap by filling the gaps and keeping information up to date. This goal is reachable by providing an easy-to-use tool that helps anyone (even your granny) to improve the map data for everyone.
+Organic Maps allows adding or editing POIs on the map even offline, and uploading all edits directly into OpenStreetMap when the connection is available again. The Editor is designed to be easy-to-use, so that anyone (even your granny) can improve the map data for everyone. Improving and expanding the editing tool is crucial for improving the map data as it allow our users to fill gaps and keeping information up to date.
 
-There are a [lot of issues and features](https://github.com/organicmaps/organicmaps/issues?q=is%3Aissue+is%3Aopen+label%3AEditor+) related to Editor in Organic Maps.
+There are [several issues and features](https://github.com/organicmaps/organicmaps/issues?q=is%3Aissue+is%3Aopen+label%3AEditor+) related to the Organic Maps Editor. For an overview over the most important ones, take a look at the [Collection of Editor issues](https://github.com/organicmaps/organicmaps/issues/6364) as well as the [Editor UX issues](https://github.com/organicmaps/organicmaps/issues/9385).
 
-Some advanced ideas:
-- Add missing road speed limit info and other important traffic signs or turn restrictions
-- Add speed cameras and traffic lights
+The scope of the project includes both fixing bugs as well as expanding the functionality. Some possible tasks to work on:
+- [Enable business change when editing a POI  #3491](https://github.com/organicmaps/organicmaps/issues/3491)
+- [Allow adding and editing of more complex OSM types #4523](https://github.com/organicmaps/organicmaps/issues/4523)
+- [Add category icons to the editor category list #9357](https://github.com/organicmaps/organicmaps/issues/9357)
+- [Make it possible to add OSM note to the specific location #266](https://github.com/organicmaps/organicmaps/issues/266)
 - Upload recorded tracks to OpenStreetMap to draw missing roads later, or directly draw roads using the recorded data
-- Recognize street names or road signs using a camera
-- An easy way to map public transport stops and routes
+- [List recently used categories when adding objects to openstreetmap #8033](https://github.com/organicmaps/organicmaps/issues/8033)
 
 **Scope of Work:**
 
