@@ -12,7 +12,7 @@ The tone of responses should be:
 - Thankful for their responses and support no matter their review or rating
 
 ## Email Support
-Chatwoot
+Chatwoot (in evaluation)
 
 ## App Store Reviews
 Appfollow
