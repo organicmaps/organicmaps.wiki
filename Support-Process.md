@@ -3,7 +3,7 @@
 Responses are preferred to be in the language the person used to communicate. Tools like ChatGPT typically provide fairly good quality translation (DeepL is ok as well). The default language is English, so responses can also be done in English.
 
 ## Response Time SLA
-Within 24 hours
+Target: Within 24 hours
 
 ## Approach
 The tone of responses should be:
