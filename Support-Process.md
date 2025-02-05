@@ -32,3 +32,4 @@ A critical part of support and interaction with people is to capture all feedbac
 [quote of the request]
 No need to include name or username of requestor.
 - If no Issue exists, create a new issue with all info: source, date, quote.
+In reply include the issue number in case they want to keep track of it.
