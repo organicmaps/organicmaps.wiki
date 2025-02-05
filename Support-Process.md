@@ -1,9 +1,15 @@
 
 ## Languages
-The default response language is English, even if a person contacted in another language.  But if a person is a native speaker in a certain language, or using natural and very effective translation tools such as ChatGPT, responses can be in the original language.
+Responses are preferred to be in the language the person used to communicate. Tools like ChatGPT typically provide fairly good quality translation (DeepL is ok as well). The default language is English, so responses can also be done in English.
 
 ## Response Time SLA
 Within 24 hours
+
+## Approach
+The tone of responses should be:
+- Friendly/positive
+- Empathetic/understanding of issues people may be dealing with
+- Thankful for their responses and support no matter their review or rating
 
 ## Email Support
 Chatwoot
