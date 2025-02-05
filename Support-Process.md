@@ -17,7 +17,7 @@ Chatwoot (in evaluation)
 ## App Store Reviews
 Appfollow
 
-### Responses
+### Replies
 The reviews for Apple App Store and Google Play are displayed within Appfollow, and responses are done there as well.  For positive reviews, at the end of the response, it's a good idea to thank people for their support:
 "Thank you for your support"
 
