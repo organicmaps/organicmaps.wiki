@@ -9,7 +9,7 @@ Target: Within 24 hours
 The tone of responses should be:
 - Friendly/positive
 - Empathetic/understanding of issues people may be dealing with
-- Thankful for their responses and support no matter their review or rating
+- Thankful for their responses and support, no matter their review or rating
 
 ## Email Support
 Chatwoot (in evaluation)
