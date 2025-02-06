@@ -4,8 +4,7 @@ Responses are preferred to be in the language the person used to communicate. To
 
 ## Response Time SLA
 Email: Target within 24 hours
-App store reviews: Troubleshooting issues - 24 hours
-                   General review - 48 hours
+App store reviews: Troubleshooting issues - 24 hours. General reviews - 48 hours
 
 ## Approach
 The tone of responses should be:
