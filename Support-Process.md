@@ -7,10 +7,11 @@ Email: Target within 24 hours
 App store reviews: Troubleshooting issues - 24 hours. General reviews - 48 hours
 
 ## Approach
-The tone of responses should be:
+The tone of responses:
 - Friendly/positive
 - Empathetic/understanding of issues people may be dealing with
-- Thankful for their responses and support, no matter their review or rating
+- Thankful: for reaching out for leaving review, no matter their review or rating
+- Grateful for their support, even if they don't sound grateful
 
 ## Email Support
 Chatwoot (in evaluation)
