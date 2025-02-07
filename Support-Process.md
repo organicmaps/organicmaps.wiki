@@ -30,9 +30,9 @@ If a person gave gave less than 5 stars because they are requesting a feature or
 A critical part of support and interaction with people is to capture all feedback and requests to ensure they are documented and represent what people want and how often features are requested.  This information contributes to prioritization of GitHub Issues which create the biggest pain points for people or Issues which receive the most requests.
 - Search GitHub Issues to see if there is an existing request for the same thing.  If issue exists, add a comment in English (for consistency, translated to English for all languages), including the following info:
 > [source - Apple App Store, Google Play Store, or Email]
-
+>
 > [date of request]
-
+>
 > [quote of the request]
 
 No need to include name or username of requestor.
