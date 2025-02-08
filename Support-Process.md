@@ -12,7 +12,8 @@ Appfollow - Includes both Google Play Store and Apple App Store. The reviews are
 
 ## Response Time SLA
 Email: Target within 24 hours
-App store reviews: Troubleshooting issues - 24 hours. General reviews - 48 hours
+
+Reviews in App Stores: Troubleshooting issues - 24 hours. General reviews - 48 hours
 
 ## Languages
 Responses are preferred to be in the language the person used to communicate. AI tools like ChatGPT typically provide pretty good quality translations (DeepL is ok as well). The default language is English, so English is a good second option.
