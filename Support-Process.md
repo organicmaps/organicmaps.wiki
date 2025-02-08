@@ -33,16 +33,16 @@ Thanks for the support
 
 ### Scenarios
 
-_Perfect Reviews_
+**_Perfect Reviews_**
 
 A person gave 5-stars and wrote only positive about the app, continue the positive sentiment; not necessary to bring up that we are working on improving the app, just a thank you for their support. Also, no need to specifically thank for 5-stars, as that may appear like excessive focus on getting all the stars, rather on the product itself.
 
-_Asking to Reconsider Rating_
+**_Asking to Reconsider Rating_**
 
 If rating was because they are requesting a feature or had an issue that was resolved, this is a good example how to ask to re-consider their rating:
 > Thank you for your feedback! We are working on adding [x feature] and appreciate your suggestions. We are a small team of volunteers and your rating is important to us. If you are generally satisfied with the app, we would appreciate it if you would consider updating your rating. Thank you for your support!
 
-_Feature Requests_
+**_Feature Requests_**
 
 Example
 > This is a great idea, we added your request to Issue #xxxxx”
