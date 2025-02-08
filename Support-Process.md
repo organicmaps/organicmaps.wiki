@@ -1,5 +1,7 @@
+Support is is very important to Organic Maps as it connects people who use the app with the people who develop the app. This connection builds community and ensure the team is aligned with what people find important.
 
-## Channels
+_**Channels**_
+Currently support only includes app store reviews and email. Social media is not included, but may be at a later time.
 
 ### Email
 Chatwoot (in evaluation)
