@@ -28,8 +28,7 @@
 
 [Installing Organic Maps from GitHub using Obtanium](https://github.com/organicmaps/organicmaps/wiki/Installing-Organic-Maps-from-GitHub-using-Obtainium)
 
-[Release Process]
-(https://github.com/organicmaps/organicmaps/wiki/Release-Process)
+[Release Process](https://github.com/organicmaps/organicmaps/wiki/Release-Process)
 
 </dd>
 </dl>
