@@ -30,6 +30,10 @@
 </dd>
 </dl>
 
+[Release Process]
+(https://github.com/organicmaps/organicmaps/wiki/Release-Process)
+
+
 ### Product
 <dl>
 <dd>
