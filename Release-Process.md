@@ -1,5 +1,5 @@
 
-**Release Management Principles**
+**Release Management**
 https://github.com/organicmaps/organicmaps/pull/9974/files
 
 **Alpha/Beta Publishing**
