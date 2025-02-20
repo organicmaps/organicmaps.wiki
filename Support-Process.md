@@ -52,11 +52,12 @@ If it’s a highly requested feature, no need to mention that it's highly reques
 
 Documenting the requests and issues in GitHub is critical for the team outside of support to know what people are requesting and how often, which is highly important for prioritization. And it's important for the requestor to know their feedback made it to the development team.
 - Search GitHub Issues for existing requests.  Add to existing issue or create new issue. Add a comment in English (translated if necessary), including:
+> Feature Request
+>
 > [date of request]
 >
-> [source - Apple App Store, Google Play Store, or Email]
+> [source - Apple App Store, Google Play Store, Email]
 >
-> Review/Email
 > [quote of the request]
 
 Not necessary to include name or username of requestor.
