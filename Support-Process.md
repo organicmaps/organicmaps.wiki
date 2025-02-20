@@ -56,7 +56,7 @@ Documenting the requests and issues in GitHub is critical for the team outside o
 >
 > [date of request]
 >
-> [source - Apple App Store, Google Play Store, Email]
+> [source - Apple App Store Review, Google Play Store Review, Email]
 >
 > [quote of the request]
 
