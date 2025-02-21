@@ -1,4 +1,4 @@
-# Feature Disparity: Organic Maps (iOS vs. Android)
+# iOS vs. Android
 
 This table highlights differences in feature availability between the iOS and Android versions of Organic Maps.
 
@@ -15,6 +15,6 @@ This table highlights differences in feature availability between the iOS and An
 
 
 ### Notes:
-- Features marked with 🚫 indicate they are not currently available on that platform.
-- Some features are planned for future updates, while others are limited due to platform restrictions.
-- If you have feedback or requests, consider opening an issue on [GitHub](https://github.com/organicmaps/organicmaps/issues).
+- Features marked with 🚫 indicate they are not yet available on that platform.
+- Some features are planned for future updates.
+- If you have feedback or requests, consider opening an [issue on GitHub](https://github.com/organicmaps/organicmaps/issues).
