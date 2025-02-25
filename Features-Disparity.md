@@ -12,9 +12,14 @@ This table highlights differences in feature availability between the iOS and An
 | **Bookmarks Export**          |     ✅     | ✅              | |
 | **CarPlay / Android Auto**  | ✅          | ✅              |  |
 | **Alternative Routes**  | 🚫          | 🚫              |  |
+| **Reorder Stops**  | 🚫          | 🟡              | Users are testing an alpha version | 
 
 
 Notes:
-- Features marked with 🚫 indicate they are not yet available on that platform.
-- Some features are planned for future updates.
+
+🚫: Not available
+🟡: Alpha testing    
+🟠: Beta testing
+✅: Available
+
 - If you have feedback or requests, consider opening an [issue on GitHub](https://github.com/organicmaps/organicmaps/issues).
