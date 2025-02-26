@@ -19,7 +19,7 @@ Notes:
 
 🚫: Not available
 🟡: Alpha testing    
-🟠: Beta testing
+🔶: Beta testing
 ✅: Available
 
 - If you have feedback or requests, consider opening an [issue on GitHub](https://github.com/organicmaps/organicmaps/issues).
