@@ -12,7 +12,7 @@ This table highlights differences in feature availability between the iOS and An
 | **Bookmarks Export**          |     ✅     | ✅              | |
 | **CarPlay / Android Auto**  | ✅          | ✅              |  |
 | **Alternative Routes**  | 🚫          | 🚫              |  |
-| **Reorder Stops**  | 🚫          | 🟡              | Users are testing an alpha version | 
+| **Reorder Stops**  | ✅          | 🟡              | Users are testing an alpha version | 
 
 
 Notes:
