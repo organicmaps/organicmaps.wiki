@@ -9,7 +9,6 @@
   - [CarPlay Improvements](#carplay-improvements)
   - [Photos from Wikidata](#photos-from-wikidata)
   - [OpenStreetMap Editor Improvements](#openstreetmap-editor-improvements)
-  - [Consolidate and Normalize Planet's Elevation Data](#consolidate-and-normalize-planets-elevation-data)
 
 # Program
 
@@ -220,38 +219,3 @@ TBD
 - https://www.openstreetmap.org/
 - https://wiki.openstreetmap.org/wiki/Editors
 - https://github.com/organicmaps/organicmaps/issues?q=is%3Aissue+is%3Aopen+label%3AEditor+
-
-## Consolidate and Normalize Planet's Elevation Data
-
-This task is a pre-requisite for enabling the development of a 3D terrain model. High-quality elevation data is essential for implementing hillshades and improved isolines, particularly for hiking and cycling navigation. Elevation data comes from multiple sources with varying accuracy, including SRTM (currently used in Organic Maps), national elevation datasets, GPS data from OpenStreetMap (OSM), and other external sources**. This project aims to consolidate, clean, and normalize elevation data to create a well-structured and reliable dataset for future development.
-
-**Scope of Work:**
-
-- Select an appropriate base/normalized format optimized for fast data retrieval.
-- Develop scripts, tools, and binaries to extract, clean, and normalize elevation data from multiple sources.
-- Ensure compatibility with existing elevation datasets and future 3D terrain rendering.
-- Document the process, tools, and data format for maintainability and future expansion.
-
-**Estimate:**
-
-Medium complexity, 175 hours
-
-**Required Skills:**
-
-- Large-scale data processing and normalization
-- Experience with elevation data formats
-- Familiarity with SRTM, GPS-based elevation data, and geospatial analysis
-
-**Mentors:**
-
-- [@pastk](https://github.com/pastk)
-
-**References:**
-
-- [GTFS Documentation](https://developers.google.com/transit/gtfs)
-- [GTFS Processing Tool](https://github.com/alexey-zakharenkov/subways)
-- [Subway Index](https://cdn.organicmaps.app/subway/index.html)
-- [Related Issues](https://github.com/organicmaps/organicmaps/issues?q=is%3Aissue+is%3Aopen+label%3A%22Public+Transport%22)
-- [Issue #790](https://github.com/organicmaps/organicmaps/issues/790)
-- [Issue #837](https://github.com/organicmaps/organicmaps/issues/837)
-
