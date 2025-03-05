@@ -47,7 +47,7 @@
 <dl>
 <dd>
 
-[FAQ](https://docs.google.com/document/d/1A5B_brDnL3grv7Q7LUOkzNu47uYu1bWV9KyQ1WXEyzI/edit?usp=sharing)
+[FAQ](https://docs.google.com/document/d/10i_7mv7w5LqO6QZLsqIT9pyIPNiXCVasyLkmsJ1LWsA/edit?usp=sharing)
 </dd>
 </dl>
 
