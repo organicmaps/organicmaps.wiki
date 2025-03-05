@@ -7,6 +7,8 @@
 <dl>
 <dd>
 
+[Design Principles](https://github.com/organicmaps/organicmaps/wiki/Design-Principles)
+
 [Icon design guidelines](https://github.com/organicmaps/organicmaps/wiki/Icon-design-guidelines)
 
 [Icons](https://github.com/organicmaps/organicmaps/wiki/Icons)
