@@ -29,7 +29,8 @@ Community focused
 | Productivity | Translation | HuggingChat |
 | Productivity | File Storage | OnlyOffice |
 | Product Management | Prioritization | GitHub |
-| Product Management | Design | Penpot + Figma |
+| Product Management | UI Design | Penpot + Figma |
+| Product Management | Graphic Design | Inkscape |
 | Engineering | Translations | Weblate |
 | Engineering | Code Repo | GitHub |
 
