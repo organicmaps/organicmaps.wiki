@@ -32,7 +32,7 @@ Community focused
 | Product Management | UI Design | Penpot + Figma |
 | Product Management | Graphic Design | Inkscape |
 | Engineering | Translations | Weblate |
-| Engineering | Code Repo | GitHub |
+| Community | Social Media | Mastodon, Bluesky |
 
 
 
