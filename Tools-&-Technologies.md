@@ -16,16 +16,17 @@ While we also use tools which do not necessarily have a community focus, prefere
 | Category   | Function   | Name     |
 |-------------------|--------------|--------------|
 | Productivity | Team Messaging | Zulip |
-| Productivity | Email, Calendar, Contacts | Tuta Mail (TBD) |
+| Productivity | Email, Calendar, Contacts | Tuta Mail _(TBD)_ |
 | Productivity | Document Collaboration | OnlyOffice |
 | Productivity | File Storage | OnlyOffice |
 | Productivity | Video Conferencing | Briefing |
 | Productivity | AI Chat | HuggingChat |
-| Product Management | UI Design | Penpot |
-| Engineering | Translations | OpenStreetMap |
+| Design | UI/UX Design | Penpot |
+| Engineering | Map data | OpenStreetMap |
 | Engineering | Translations | Weblate |
+| Engineering | Code Repo | Gitea _(TBD)_ |
 | Community | Social Media | Mastodon, Bluesky |
-| Community | App store | F-droid |
+| Community | App stores | F-droid, Flathub |
 
 
 
