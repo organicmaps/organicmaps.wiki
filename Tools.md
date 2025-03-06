@@ -19,45 +19,20 @@ Community focused
 ***
 
 
-
-### Productivity
-_Team Messaging_
-
-**Zulip**
-
-
-_Email, Calendar, Contacts_
-
-**Tuta Mail (TBD)**
-
-
-_Document Collaboration_
-OnlyOffice
-
-
-File Storage
-**OnlyOffice**
+| Category   | Function   | Tool     |
+|-------------------|---------|---------|
+| Productivity | Team Messaging | Zulip |
+| Productivity | Email, Calendar, Contacts | Tuta Mail (TBD) |
+| Productivity | Document Collaboration | OnlyOffice |
+| Productivity | File Storage | OnlyOffice |
+| Productivity | Video Conferencing | Briefing |
+| Productivity | Translation | HuggingChat |
+| Productivity | File Storage | OnlyOffice |
+| Product Management | Prioritization | GitHub |
+| Product Management | Design | Penpot + Figma |
+| Engineering | Translations | Weblate |
+| Engineering | Code Repo | GitHub |
 
 
-Video Conferencing
-**Briefing**
 
-
-Translator
-**HuggingChat**
-
-
-Task Management
-**GitHub**
-
-## Product Management
-Design
-**Penpot + Figma**
-
-## Engineering
-Translations
-**Weblate**
-
-Code Repo
-**GitHub**
 
