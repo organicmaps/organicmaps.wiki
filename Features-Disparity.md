@@ -6,10 +6,13 @@ This table highlights differences in feature availability between the iOS and An
 |-----------------------------|------------|----------------|-------|
 | **Public Transport Routes** | 🚫         | 🚫          |Planned for the long term |
 | **GPX Track Recording**     | ✅         | ✅             | |
+| **Track Recording Altitued Panel**  | 🟡          | 🚫             | In development | 
 | **Speed Limits Display**    | ✅         | ✅             | |
 | **Lane Guidance**           |  🚫      |     ✅         | iOS not being developed yet https://github.com/organicmaps/organicmaps/issues/6148  |
 | **Bookmarks Sync**          | ✅         | 🚫             | Cloud sync in beta for iOS |
-| **Bookmarks Export**          |     ✅     | ✅              | |
+| **Bookmarks Export (Whole Folder)**          |     ✅     | ✅              | KMZ, GPX|
+| **Bookmarks Export (Individual Track)**          |          |🚫              | |
+| **Bookmarks Sorting**          |          |✅              | |
 | **CarPlay / Android Auto**  | ✅          | ✅              |  |
 | **Alternative Routes**  | 🚫          | 🚫              |  |
 | **Reorder Stops**  | ✅          | 🟡              | Users are testing an alpha version | 
