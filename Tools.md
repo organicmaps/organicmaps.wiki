@@ -1,30 +1,37 @@
 Organic Maps is a leader in privacy and open-source, and aims to use apps and systems internally that support this philosophy.
 
-**Priorities**
+### Priorities
+
 Great UX
 - Intuitive interface
 - iOS, Android and desktop support
 - Necessary features
+
 Easy management
 - Cloud-based
 - Scales to many contributors
+
 Community focused
 - Open Source
 - Privacy-focused
 
 
+***
 
 
-## Productivity
-Team Messaging
+
+### Productivity
+_Team Messaging_
+
 **Zulip**
 
 
-Email, Calendar, Contacts
-_Tuta Mail (TBD)_
+_Email, Calendar, Contacts_
+
+**Tuta Mail (TBD)**
 
 
-Document Collaboration
+_Document Collaboration_
 OnlyOffice
 
 
