@@ -69,6 +69,13 @@
 </dd>
 </dl>
 
+### Localization
+<dl>
+<dd>
+
+[Translations](https://github.com/organicmaps/organicmaps/blob/master/docs/TRANSLATIONS.md#Development)
+</dd>
+</dl>
 
 ### Projects
 <dl>
