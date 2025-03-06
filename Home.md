@@ -41,9 +41,9 @@
 <dl>
 <dd>
 
-[UX User Journeys](https://github.com/organicmaps/organicmaps/wiki/UX-User-Journeys)
-
 [Priorities Board](https://github.com/orgs/organicmaps/projects/6/views/8)
+
+[UX User Journeys](https://github.com/organicmaps/organicmaps/wiki/UX-User-Journeys)
 
 </dd>
 </dl>
