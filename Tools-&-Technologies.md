@@ -1,37 +1,31 @@
 Organic Maps is a leader in privacy and open-source, and aims to use apps and systems internally that support this philosophy.
 
-### Priorities
+### Preferences
 
-Great UX
-- Intuitive interface
-- iOS, Android and desktop support
-- Necessary features
+While we also use tools which do not necessarily have a community focus, preference is on those which more closely align with our values.
 
-Easy management
-- Cloud-based
-- Scales to many contributors
+**Community**
+- Open source
+- Data privacy focused
 
-Community focused
-- Open Source
-- Privacy-focused
 
 
 ***
 
 
-| Category   | Function   | Tool     |
-|-------------------|---------|---------|
+| Category   | Function   | Name     |
+|-------------------|--------------|--------------|
 | Productivity | Team Messaging | Zulip |
 | Productivity | Email, Calendar, Contacts | Tuta Mail (TBD) |
 | Productivity | Document Collaboration | OnlyOffice |
 | Productivity | File Storage | OnlyOffice |
 | Productivity | Video Conferencing | Briefing |
-| Productivity | Translation | HuggingChat |
-| Productivity | File Storage | OnlyOffice |
-| Product Management | UI Design | Penpot + Figma |
-| Product Management | Graphic Design | Inkscape |
+| Productivity | AI Chat | HuggingChat |
+| Product Management | UI Design | Penpot |
+| Engineering | Translations | OpenStreetMap |
 | Engineering | Translations | Weblate |
 | Community | Social Media | Mastodon, Bluesky |
+| Community | App store | F-droid |
 
 
 
