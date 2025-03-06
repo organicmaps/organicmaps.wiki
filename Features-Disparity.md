@@ -6,7 +6,7 @@ This table highlights differences in feature availability between the iOS and An
 |-----------------------------|------------|----------------|-------|
 | **Public Transport Routes** | 🚫         | 🚫          |Planned for the long term |
 | **GPX Track Recording**     | ✅         | ✅             | |
-| **Track Recording Altitued Panel**  | 🟡          | 🚫             | In development | 
+| **Track Recording Altitud Panel**  | 🟡          | 🚫             | In development | 
 | **Speed Limits Display**    | ✅         | ✅             | |
 | **Lane Guidance**           |  🚫      |     ✅         | iOS not being developed yet https://github.com/organicmaps/organicmaps/issues/6148  |
 | **Bookmarks Sync**          | ✅         | 🚫             | Cloud sync in beta for iOS |
