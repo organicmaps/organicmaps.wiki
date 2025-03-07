@@ -24,7 +24,7 @@ While we also use tools which do not necessarily have a community focus, prefere
 | Design | UI/UX Design | Penpot |
 | Engineering | Map data | OpenStreetMap |
 | Engineering | Translations | Weblate |
-| Engineering | Code Repo | Gitea _(TBD)_ |
+| Engineering | Code Repo | Codeberg _(TBD)_ |
 | Community | Social Media | Mastodon, Bluesky |
 | Community | App stores | F-droid, Flathub |
 
