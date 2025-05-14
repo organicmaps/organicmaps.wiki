@@ -17,7 +17,7 @@ Figma|[Place Page Design (by EF)](https://www.figma.com/design/50sEaZ2et7x8IFjVn
 Figma|[Place Page Design (by Oleg)](https://www.figma.com/design/0DRA7RWLYNeH1zomKCR7ei/OM-Place-Page-Donations)|
 Figma|[Primary](https://www.figma.com/file/7TnH4biaVjEcwfgsXPoaQn/ASO-OMAPS?type=design&mode=design&t=eBwYxIQId2Te0Nzw-0)|
 Figma|[App Features](https://www.figma.com/file/nYquGx60mBM3QQXBEce44A/OM-App-Features)|
-Figma|[About Page](https://www.figma.com/file/dcIPOYtb5LVwpMtfS67myA/OM-App---About-Page)|
+Figma|[About Page (iOS)](https://www.figma.com/design/dcIPOYtb5LVwpMtfS67myA/OM-About-Page--iOS-)|iOS 100%
 Figma|[Place Page](https://www.figma.com/file/4IJ7QbJ207Z66OQTXRuBlF)|
 Figma|[Icons](https://www.figma.com/file/n2m11UyvO98ipgQBtGLaYm/Organic-Maps-Icons?type=design&node-id=490%3A2&mode=design&t=d4WiTmASWQesItnB-1)|
 Figma|[Downloads](https://www.figma.com/file/XVyP362pKaBtqEcyyTbsIJ)|
