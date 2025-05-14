@@ -15,7 +15,7 @@ Figma|[Track Recording](https://www.figma.com/design/bCL1hD0t3sAX4eK2d44fID/OM-T
 Figma|[~Track Recording (GSoC 2024)~](https://www.figma.com/design/gRWUEi7riwrtHtuJRNrqgg/OM-Track-Recorder--GSoC-2024-)|iOS 100%; Android 100%
 Figma|[Place Page Design (by EF)](https://www.figma.com/design/50sEaZ2et7x8IFjVnn1bVV/OM-Place-Page-Design--iOS-by-EF-)|
 Figma|[Place Page Design (by Oleg)](https://www.figma.com/design/0DRA7RWLYNeH1zomKCR7ei/OM-Place-Page-Donations)|
-Figma|[App Features](https://www.figma.com/file/nYquGx60mBM3QQXBEce44A/OM-App-Features)|
+Figma|[~App Features~](https://www.figma.com/file/nYquGx60mBM3QQXBEce44A/OM-App-Features)|Deprecated
 Figma|[About Page (iOS)](https://www.figma.com/design/dcIPOYtb5LVwpMtfS67myA/OM-About-Page--iOS-)|iOS 100%
 Figma|[Place Page](https://www.figma.com/file/4IJ7QbJ207Z66OQTXRuBlF)|
 Figma|[Icons](https://www.figma.com/file/n2m11UyvO98ipgQBtGLaYm/Organic-Maps-Icons?type=design&node-id=490%3A2&mode=design&t=d4WiTmASWQesItnB-1)|
