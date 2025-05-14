@@ -12,8 +12,7 @@ Figma|[Bookmarks & Tracks (By EF)](https://www.figma.com/design/xrgJAfVqw0HNkPiL
 Figma|[First Open](https://www.figma.com/design/K26gHeLViIbsPAmsHigHk1/OM-First-Open)|
 Figma|[Track Recording](https://www.figma.com/design/bCL1hD0t3sAX4eK2d44fID/OM-Track-Recoding--Place-Page-)|iOS 100%; Android 0%
 Figma|[~Track Recording (GSoC 2024)~](https://www.figma.com/design/gRWUEi7riwrtHtuJRNrqgg/OM-Track-Recorder--GSoC-2024-)|iOS 100%; Android 100%
-Figma|[OM Place Page Design (iOS by EF)](https://www.figma.com/design/50sEaZ2et7x8IFjVnn1bVV/OM-Place-Page-Design--iOS-by-EF-
-)|
+Figma|[OM Place Page Design (iOS by EF)](https://www.figma.com/design/50sEaZ2et7x8IFjVnn1bVV/OM-Place-Page-Design--iOS-by-EF-)|
 Figma|[Primary](https://www.figma.com/file/7TnH4biaVjEcwfgsXPoaQn/ASO-OMAPS?type=design&mode=design&t=eBwYxIQId2Te0Nzw-0)|
 Figma|[App Features](https://www.figma.com/file/nYquGx60mBM3QQXBEce44A/OM-App-Features)|
 Figma|[About Page](https://www.figma.com/file/dcIPOYtb5LVwpMtfS67myA/OM-App---About-Page)|
