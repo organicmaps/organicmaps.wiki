@@ -8,6 +8,10 @@ Figma|[~~Route Planning (v1)~~](https://www.figma.com/design/9CvJcUMN0I7EV4ITeN7
 Figma|[~~Route Planning (v0)~~](https://www.figma.com/design/u9l4ytCVy3UFIyniAJLAy5/OM-App---Route-Planning--v0-)|Deprecated
 Figma|[Bookmarks & Tracks - iOS](https://www.figma.com/design/WtOxLiyLfOVeDxsbLNjgMq/OM-Favorites--Bookmarks---Tracks-)|
 Figma|[Bookmarks & Tracks - Android](https://www.figma.com/file/xrgJAfVqw0HNkPiLmE3TXF/OM-Android-Bookmarks-%2526-Tracks)|
+Figma|[Bookmarks & Tracks (Alternative Version)](https://www.figma.com/design/dWBTcSkBWn3bu7O9haX8Vu/OM-Bookmarks---Tracks--Alternative-Version-)|
+Figma|[Bookmarks & Tracks](https://www.figma.com/design/V0KOS4KWeAcUj5TscwSC9l/OM-Bookmarks---Tracks)|
+Figma|[Track Recording](https://www.figma.com/design/bCL1hD0t3sAX4eK2d44fID/OM-Track-Recoding--Place-Page-)|iOS 100%; Android 0%
+Figma|[~Track Recording (GSoC 2024)~](https://www.figma.com/design/gRWUEi7riwrtHtuJRNrqgg/OM-Track-Recorder--GSoC-2024-)|iOS 100%; Android 100%
 Figma|[Primary](https://www.figma.com/file/7TnH4biaVjEcwfgsXPoaQn/ASO-OMAPS?type=design&mode=design&t=eBwYxIQId2Te0Nzw-0)|
 Figma|[App Features](https://www.figma.com/file/nYquGx60mBM3QQXBEce44A/OM-App-Features)|
 Figma|[About Page](https://www.figma.com/file/dcIPOYtb5LVwpMtfS67myA/OM-App---About-Page)|
@@ -15,7 +19,6 @@ Figma|[Place Page](https://www.figma.com/file/4IJ7QbJ207Z66OQTXRuBlF)|
 Figma|[Icons](https://www.figma.com/file/n2m11UyvO98ipgQBtGLaYm/Organic-Maps-Icons?type=design&node-id=490%3A2&mode=design&t=d4WiTmASWQesItnB-1)|
 Figma|[Downloads](https://www.figma.com/file/XVyP362pKaBtqEcyyTbsIJ)|
 Figma|[Navigation](https://www.figma.com/file/xvyX3Op0gsWyYkMMhOSWK9/OM-navigation?type=design&mode=design&t=Qci4RP6FhL1KDXmB-0)|
-Figma|[Track Recording](https://www.figma.com/design/5R5LmdM6L4GyfWjSrtlFqZ/OM-Track-Recoding-by-KK)|
 Figma|[Website Redesign 2.0](https://www.figma.com/file/i4sYqqho8jruMu5sFFmRXd/Website-Redesign-2.0?type=design&node-id=0%3A1&mode=design&t=GqlFgMI5Y045IUuY-1)|
 Figma|[Website Redesign](https://www.figma.com/file/oNEntnxkOIA0DrsTL1dRpD/Organic-Maps?type=design&node-id=0%3A1&mode=design&t=lFVTrrw5u4BXNPd6-1)|deprecated?|
 Figma|[In-App Donations](https://www.figma.com/file/0DRA7RWLYNeH1zomKCR7ei)|
