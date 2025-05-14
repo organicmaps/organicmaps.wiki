@@ -29,5 +29,6 @@ Figma|[~App Store Screenshots~](https://www.figma.com/file/7TnH4biaVjEcwfgsXPoaQ
 **Icons** | -- | --
 Figma|[Icons](https://www.figma.com/file/n2m11UyvO98ipgQBtGLaYm/Organic-Maps-Icons?type=design&node-id=490%3A2&mode=design&t=d4WiTmASWQesItnB-1)|
 Google Sheet|[Icon Origin List](https://docs.google.com/spreadsheets/d/1trliZW_VhaQ05h335NopBuIXhcRkvE7e)|Currently out of sync
-Google Drive|[Brandbook by URA design](https://drive.google.com/drive/folders/13_LMCBQK5ioPx69vgKN-ONL5PtcIN3gf)|
 Google Drive|[Official Logo](https://drive.google.com/drive/folders/1N1TKt4zynvZYuFwZQZbpLF7umiLt_mpL)|
+**Other** | -- | --
+Google Drive|[Brandbook by URA design](https://drive.google.com/drive/folders/13_LMCBQK5ioPx69vgKN-ONL5PtcIN3gf)|
