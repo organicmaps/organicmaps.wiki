@@ -15,7 +15,6 @@ Figma|[Track Recording](https://www.figma.com/design/bCL1hD0t3sAX4eK2d44fID/OM-T
 Figma|[~Track Recording (GSoC 2024)~](https://www.figma.com/design/gRWUEi7riwrtHtuJRNrqgg/OM-Track-Recorder--GSoC-2024-)|iOS 100%; Android 100%
 Figma|[Place Page Design (by EF)](https://www.figma.com/design/50sEaZ2et7x8IFjVnn1bVV/OM-Place-Page-Design--iOS-by-EF-)|
 Figma|[Place Page Design (by Oleg)](https://www.figma.com/design/0DRA7RWLYNeH1zomKCR7ei/OM-Place-Page-Donations)|
-Figma|[Primary](https://www.figma.com/file/7TnH4biaVjEcwfgsXPoaQn/ASO-OMAPS?type=design&mode=design&t=eBwYxIQId2Te0Nzw-0)|
 Figma|[App Features](https://www.figma.com/file/nYquGx60mBM3QQXBEce44A/OM-App-Features)|
 Figma|[About Page (iOS)](https://www.figma.com/design/dcIPOYtb5LVwpMtfS67myA/OM-About-Page--iOS-)|iOS 100%
 Figma|[Place Page](https://www.figma.com/file/4IJ7QbJ207Z66OQTXRuBlF)|
@@ -26,5 +25,6 @@ Figma|[Website Redesign 2.0](https://www.figma.com/file/i4sYqqho8jruMu5sFFmRXd/W
 Figma|[Website Redesign](https://www.figma.com/file/oNEntnxkOIA0DrsTL1dRpD/Organic-Maps?type=design&node-id=0%3A1&mode=design&t=lFVTrrw5u4BXNPd6-1)|deprecated?|
 Figma|[Place Page Donations](https://www.figma.com/design/0DRA7RWLYNeH1zomKCR7ei/OM-Place-Page-Donations)|iOS 100%; Android 100%
 Figma|[~Donations & In-App~](https://www.figma.com/design/lgI2TgoUVKoXcRFPCUPT0x/OM-Donations-and-In-App)|Deprecated
+Figma|[~App Store Screenshots~](https://www.figma.com/file/7TnH4biaVjEcwfgsXPoaQn/ASO-OMAPS?type=design&mode=design&t=eBwYxIQId2Te0Nzw-0)|Deprecated
 Google Drive|[Design Folder](https://drive.google.com/drive/folders/1qZ1FtmBXSne6jyon--eLY3lofUL8WmXi)|
 Google Sheet|[Icon Origin List](https://docs.google.com/spreadsheets/d/1trliZW_VhaQ05h335NopBuIXhcRkvE7e)|Currently out of sync
