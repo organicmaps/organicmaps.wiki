@@ -6,10 +6,9 @@ Figma|[Search](https://www.figma.com/file/NVxK4owQmNjEyjPCxHcvmS)|2025-05-14 iOS
 Figma|[Route Planning](https://www.figma.com/design/xjndjxmXFelZm2HuXfewWV/OM-App---Route-Planning)|iPhone: 90%; iPad - 0%; Android - 0%.
 Figma|[~~Route Planning (v1)~~](https://www.figma.com/design/9CvJcUMN0I7EV4ITeN7ls5/OM-App---Route-Planning--v1-)|Deprecated
 Figma|[~~Route Planning (v0)~~](https://www.figma.com/design/u9l4ytCVy3UFIyniAJLAy5/OM-App---Route-Planning--v0-)|Deprecated
-Figma|[Bookmarks & Tracks - iOS](https://www.figma.com/design/WtOxLiyLfOVeDxsbLNjgMq/OM-Favorites--Bookmarks---Tracks-)|
-Figma|[Bookmarks & Tracks - Android](https://www.figma.com/file/xrgJAfVqw0HNkPiLmE3TXF/OM-Android-Bookmarks-%2526-Tracks)|
-Figma|[Bookmarks & Tracks (Alternative Version)](https://www.figma.com/design/dWBTcSkBWn3bu7O9haX8Vu/OM-Bookmarks---Tracks--Alternative-Version-)|
-Figma|[Bookmarks & Tracks](https://www.figma.com/design/V0KOS4KWeAcUj5TscwSC9l/OM-Bookmarks---Tracks)|
+Figma|[Bookmarks & Tracks (iOS)](https://www.figma.com/design/WtOxLiyLfOVeDxsbLNjgMq/OM-Bookmarks---Tracks--iOS-)|
+Figma|[Bookmarks & Tracks (Android)](https://www.figma.com/design/dWBTcSkBWn3bu7O9haX8Vu/OM-Bookmarks---Tracks--Android-)|
+Figma|[Bookmarks & Tracks (By EF)](https://www.figma.com/design/xrgJAfVqw0HNkPiLmE3TXF/OM--Favorites--Bookmarks---Tracks)|
 Figma|[Track Recording](https://www.figma.com/design/bCL1hD0t3sAX4eK2d44fID/OM-Track-Recoding--Place-Page-)|iOS 100%; Android 0%
 Figma|[~Track Recording (GSoC 2024)~](https://www.figma.com/design/gRWUEi7riwrtHtuJRNrqgg/OM-Track-Recorder--GSoC-2024-)|iOS 100%; Android 100%
 Figma|[Primary](https://www.figma.com/file/7TnH4biaVjEcwfgsXPoaQn/ASO-OMAPS?type=design&mode=design&t=eBwYxIQId2Te0Nzw-0)|
