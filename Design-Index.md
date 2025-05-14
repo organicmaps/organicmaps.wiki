@@ -23,12 +23,14 @@ Figma|[Navigation (by EF)](https://www.figma.com/file/xvyX3Op0gsWyYkMMhOSWK9/OM-
 Figma|[Place Page Donations](https://www.figma.com/design/0DRA7RWLYNeH1zomKCR7ei/OM-Place-Page-Donations)|iOS 100%; Android 100%
 Figma|[~Donations & In-App~](https://www.figma.com/design/lgI2TgoUVKoXcRFPCUPT0x/OM-Donations-and-In-App)|Deprecated
 **Website** | -- | --
-Figma|[Website Redesign 2.0](https://www.figma.com/file/i4sYqqho8jruMu5sFFmRXd/Website-Redesign-2.0?type=design&node-id=0%3A1&mode=design&t=GqlFgMI5Y045IUuY-1)|
-Figma|[Website Redesign](https://www.figma.com/file/oNEntnxkOIA0DrsTL1dRpD/Organic-Maps?type=design&node-id=0%3A1&mode=design&t=lFVTrrw5u4BXNPd6-1)|deprecated?|
+Figma|[Website Redesign 2.1](https://www.figma.com/design/Lbowrdx4X19yiSse1O0IFP/Website-Redesign-2.1)|
+Figma|[~Website Redesign 2.0~](https://www.figma.com/file/i4sYqqho8jruMu5sFFmRXd/Website-Redesign-2.0?type=design&node-id=0%3A1&mode=design&t=GqlFgMI5Y045IUuY-1)|Deprecated
+Figma|[~Website Redesign 1.0~](https://www.figma.com/design/3xigJdSYspfMfaMRdv4Q9d/Website-Redesign-1.0)|Deprecated
+Figma|[Website Redesign by URA Design](https://www.figma.com/design/MIDUTkajpXUJOVCP0yVG83/URA-Design---Website-Redesign)|
 Figma|[~App Store Screenshots~](https://www.figma.com/file/7TnH4biaVjEcwfgsXPoaQn/ASO-OMAPS?type=design&mode=design&t=eBwYxIQId2Te0Nzw-0)|Deprecated
 **Icons** | -- | --
 Figma|[Icons](https://www.figma.com/file/n2m11UyvO98ipgQBtGLaYm/Organic-Maps-Icons?type=design&node-id=490%3A2&mode=design&t=d4WiTmASWQesItnB-1)|
 Google Sheet|[Icon Origin List](https://docs.google.com/spreadsheets/d/1trliZW_VhaQ05h335NopBuIXhcRkvE7e)|Currently out of sync
 Google Drive|[Official Logo](https://drive.google.com/drive/folders/1N1TKt4zynvZYuFwZQZbpLF7umiLt_mpL)|
 **Other** | -- | --
-Google Drive|[Brandbook by URA design](https://drive.google.com/drive/folders/13_LMCBQK5ioPx69vgKN-ONL5PtcIN3gf)|
+Google Drive|[Brandbook by URA Design](https://drive.google.com/drive/folders/13_LMCBQK5ioPx69vgKN-ONL5PtcIN3gf)|
