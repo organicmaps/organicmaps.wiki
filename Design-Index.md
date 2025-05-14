@@ -22,6 +22,7 @@ Figma|[Downloads](https://www.figma.com/file/XVyP362pKaBtqEcyyTbsIJ)|
 Figma|[Navigation](https://www.figma.com/file/xvyX3Op0gsWyYkMMhOSWK9/OM-navigation?type=design&mode=design&t=Qci4RP6FhL1KDXmB-0)|
 Figma|[Website Redesign 2.0](https://www.figma.com/file/i4sYqqho8jruMu5sFFmRXd/Website-Redesign-2.0?type=design&node-id=0%3A1&mode=design&t=GqlFgMI5Y045IUuY-1)|
 Figma|[Website Redesign](https://www.figma.com/file/oNEntnxkOIA0DrsTL1dRpD/Organic-Maps?type=design&node-id=0%3A1&mode=design&t=lFVTrrw5u4BXNPd6-1)|deprecated?|
-Figma|[In-App Donations](https://www.figma.com/file/0DRA7RWLYNeH1zomKCR7ei)|
+Figma|[Place Page Donations](https://www.figma.com/design/0DRA7RWLYNeH1zomKCR7ei/OM-Place-Page-Donations)|iOS 100%; Android 100%
+Figma|[~Donations & In-App~](https://www.figma.com/design/lgI2TgoUVKoXcRFPCUPT0x/OM-Donations-and-In-App)|Deprecated
 Google Drive|[Design Folder](https://drive.google.com/drive/folders/1qZ1FtmBXSne6jyon--eLY3lofUL8WmXi)|
 Google Sheet|[Icon Origin List](https://docs.google.com/spreadsheets/d/1trliZW_VhaQ05h335NopBuIXhcRkvE7e)|Currently out of sync
