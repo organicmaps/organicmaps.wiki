@@ -9,6 +9,7 @@ Figma|[~~Route Planning (v0)~~](https://www.figma.com/design/u9l4ytCVy3UFIyniAJL
 Figma|[Bookmarks & Tracks (iOS)](https://www.figma.com/design/WtOxLiyLfOVeDxsbLNjgMq/OM-Bookmarks---Tracks--iOS-)|
 Figma|[Bookmarks & Tracks (Android)](https://www.figma.com/design/dWBTcSkBWn3bu7O9haX8Vu/OM-Bookmarks---Tracks--Android-)|
 Figma|[Bookmarks & Tracks (By EF)](https://www.figma.com/design/xrgJAfVqw0HNkPiLmE3TXF/OM--Favorites--Bookmarks---Tracks)|
+Figma|[First Open](https://www.figma.com/design/K26gHeLViIbsPAmsHigHk1/OM-First-Open)|
 Figma|[Track Recording](https://www.figma.com/design/bCL1hD0t3sAX4eK2d44fID/OM-Track-Recoding--Place-Page-)|iOS 100%; Android 0%
 Figma|[~Track Recording (GSoC 2024)~](https://www.figma.com/design/gRWUEi7riwrtHtuJRNrqgg/OM-Track-Recorder--GSoC-2024-)|iOS 100%; Android 100%
 Figma|[Primary](https://www.figma.com/file/7TnH4biaVjEcwfgsXPoaQn/ASO-OMAPS?type=design&mode=design&t=eBwYxIQId2Te0Nzw-0)|
