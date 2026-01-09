@@ -2,13 +2,18 @@
 - [Program](#program)
 - [Participating](#participating)
 - [Ideas](#ideas)
+  - [Satellite imagery support (1) - Prepare imagery data](#satellite-imagery-support-1---prepare-imagery-data)
+  - [Satellite imagery support (2) - Render satellite imagery layer](#satellite-imagery-support-2---render-satellite-imagery-layer)
+  - [Navigate/follow a saved/imported/recorded track](#navigatefollow-a-savedimportedrecorded-track)
+  - [Waterways Navigation and Routing (rivers, lakes, seas)](#waterways-navigation-and-routing-rivers-lakes-seas)
+  - [Alternative Routes](#alternative-routes)
   - [Bookmarks Backup to Google Drive on Android](#bookmarks-backup-to-google-drive-on-android)
-  - [Bookmarks Backup to NextCloud on Android](#bookmarks-backup-to-nextcloud-on-android)
   - [Opening Hours Parser Revamp](#opening-hours-parser-revamp)
-  - [HUD (Heads-Up Display) Mode](#hud-heads-up-display-mode)
   - [CarPlay Improvements](#carplay-improvements)
-  - [Photos from Wikidata](#photos-from-wikidata)
+  - [Photos from Wikipedia and Wikidata](#photos-from-wikipedia-and-wikidata)
   - [OpenStreetMap Editor Improvements](#openstreetmap-editor-improvements)
+  - [Consolidate and normalize Planet's elevation data](#consolidate-and-normalize-planets-elevation-data)
+  - [3D terrain and hillshades support in the core](#3d-terrain-and-hillshades-support-in-the-core)
 
 Learn more about the GSoC program, stipends, and terms on the [official website](https://summerofcode.withgoogle.com/). Don't forget to send your proposals before the deadline.
 
