@@ -86,6 +86,8 @@
 
 Google Summer of Code (GSoC)
 
+   [GSoC 2026 ideas](https://github.com/organicmaps/organicmaps/wiki/GSoC-2026-ideas)
+
    [GSoC 2025 ideas](https://github.com/organicmaps/organicmaps/wiki/GSoC-2025-ideas)
 
    [GSoC 2024 ideas](https://github.com/organicmaps/organicmaps/wiki/GSoC-2024-ideas)
