@@ -2,6 +2,7 @@
 - [Program](#program)
 - [Participating](#participating)
 - [Ideas](#ideas)
+  - [Website update](#website-update)
   - [Satellite imagery support (1) - Prepare imagery data](#satellite-imagery-support-1---prepare-imagery-data)
   - [Satellite imagery support (2) - Render satellite imagery layer](#satellite-imagery-support-2---render-satellite-imagery-layer)
   - [Navigate/follow a saved/imported/recorded track](#navigatefollow-a-savedimportedrecorded-track)
@@ -42,6 +43,21 @@ To participate in Google Summer of Code (GSoC), first ensure you meet the [eligi
 
 Explore the [GitHub Issues](https://github.com/organicmaps/organicmaps/issues) for inspiration. Below are some ideas from the team, but you are welcome to suggest your own!
 
+## Website update
+
+The existing Organic Maps website needs a fresh and unique look, while keeping the structure and links/sections operational (or properly redirected).
+
+Estimation and complexity may vary.
+
+**Required skills**: Zola/Hugo static generators, Tera template, HTML, CSS, and a bit of JS may be helpful.
+
+**Mentors**: [@biodranik](https://github.com/biodranik/), [@strump](https://github.com/strump/)
+
+**References**:
+
+- https://github.com/organicmaps/website
+- https://www.getzola.org/
+- https://keats.github.io/tera/
 
 
 ## Satellite imagery support (1) - Prepare imagery data
