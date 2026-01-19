@@ -15,7 +15,7 @@
   - [OpenStreetMap Editor Improvements](#openstreetmap-editor-improvements)
   - [Consolidate and normalize Planet's elevation data](#consolidate-and-normalize-planets-elevation-data)
   - [3D terrain and hillshades support in the core](#3d-terrain-and-hillshades-support-in-the-core)
-  - [## Desktop and mobile friendly UI for Linux and Windows](#desktop-and-mobile-friendly-ui-for-linux-and-windows)
+  - [Desktop and mobile friendly UI for Linux and Windows](#desktop-and-mobile-friendly-ui-for-linux-and-windows)
 
 Learn more about the GSoC program, stipends, and terms on the [official website](https://summerofcode.withgoogle.com/). Don't forget to send your proposals before the deadline.
 
