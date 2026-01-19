@@ -15,6 +15,7 @@
   - [OpenStreetMap Editor Improvements](#openstreetmap-editor-improvements)
   - [Consolidate and normalize Planet's elevation data](#consolidate-and-normalize-planets-elevation-data)
   - [3D terrain and hillshades support in the core](#3d-terrain-and-hillshades-support-in-the-core)
+  - [## Desktop and mobile friendly UI for Linux and Windows](#desktop-and-mobile-friendly-ui-for-linux-and-windows)
 
 Learn more about the GSoC program, stipends, and terms on the [official website](https://summerofcode.withgoogle.com/). Don't forget to send your proposals before the deadline.
 
@@ -378,3 +379,19 @@ It may also be worth taking a look at other app implementations if they have a c
 - https://www2.jpl.nasa.gov/srtm/
 - https://wiki.openstreetmap.org/wiki/Hillshading
 
+
+## Desktop and mobile friendly UI for Linux and Windows
+
+There is a desktop version of OM, used for development. With the desktop version of basic Qt6-based UI. It has many possible improvements. At the same time, the development version of the UI should also work/be supported, as we're using it actively to improve and test OM (C++ core is the same on desktops and mobiles).
+
+There are mobile versions of Linux (and there are some touch-based Windows computers) that may benefit from the UI that is more similar to iOS and Android one.
+
+There are different options on how to proceed with the UI and which framework to choose. Bring and discuss your thoughtfully thought ideas:
+- For desktop UI improvements: https://github.com/organicmaps/organicmaps/issues/6624
+- For mobile UI improvements: https://github.com/organicmaps/organicmaps/issues/2619
+
+**Estimate:** hard complexity, 350 hours
+
+**Required skills:** C++ to build the core, Qt if plan to use it, <offer your better idea if you have it>
+
+**Mentors:** [@vng](https://github.com/vng/), [@biodranik](https://github.com/biodranik/)
