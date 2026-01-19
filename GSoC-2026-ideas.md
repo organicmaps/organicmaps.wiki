@@ -3,6 +3,7 @@
 - [Participating](#participating)
 - [Ideas](#ideas)
   - [Website update](#website-update)
+  - [Run Organic Maps on Wear OS](#run-organic-maps-on-wear-os)
   - [Satellite imagery support (1) - Prepare imagery data](#satellite-imagery-support-1---prepare-imagery-data)
   - [Satellite imagery support (2) - Render satellite imagery layer](#satellite-imagery-support-2---render-satellite-imagery-layer)
   - [Navigate/follow a saved/imported/recorded track](#navigatefollow-a-savedimportedrecorded-track)
@@ -59,6 +60,18 @@ Estimation and complexity may vary.
 - https://github.com/organicmaps/website
 - https://www.getzola.org/
 - https://keats.github.io/tera/
+
+## Run Organic Maps on Wear OS
+
+Some users prefer to use their watches for navigation or to control the map when on the go. And want to use Organic Maps instead of Google Maps that consumes too much battery.
+
+**Required Skills**: Android Java, Wear OS device
+
+**Mentors**: [@biodranik](https://github.com/biodranik/), [@AndrewShkrob](https://github.com/AndrewShkrob/)
+
+**References:**
+
+- https://github.com/organicmaps/organicmaps/issues/12030
 
 
 ## Satellite imagery support (1) - Prepare imagery data
