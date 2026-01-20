@@ -74,6 +74,16 @@ Some users prefer to use their watches for navigation or to control the map when
 - https://github.com/organicmaps/organicmaps/issues/12030
 
 
+## Map styles for driving, hiking, cycling, public transport
+
+There are different scenarios for different users, we want to optimize our map styles (displayed places, roads, forests, etc.) to fit their needs.
+
+**Mentors**: [@biodranik](https://github.com/biodranik/), [@dvdmrtnz](https://github.com/dvdmrtnz/), [@vng](https://github.com/vng/)
+
+**References:**
+
+- https://github.com/organicmaps/organicmaps/blob/master/docs/STYLES.md
+
 ## Satellite imagery support (1) - Prepare imagery data
 
 There are many sources of satellite imagery data of different quality with different licenses. This task is about researching these sources, documenting them, creating necessary tools/toolchains to get/update the data, and normalizing/preparing the data to be served to our worldwide users.
