@@ -4,6 +4,7 @@
 - [Ideas](#ideas)
   - [Website update](#website-update)
   - [Run Organic Maps on Wear OS](#run-organic-maps-on-wear-os)
+  - [Map styles for driving, hiking, cycling, public transport](#map-styles-for-driving-hiking-cycling-public-transport)
   - [Satellite imagery support (1) - Prepare imagery data](#satellite-imagery-support-1---prepare-imagery-data)
   - [Satellite imagery support (2) - Render satellite imagery layer](#satellite-imagery-support-2---render-satellite-imagery-layer)
   - [Navigate/follow a saved/imported/recorded track](#navigatefollow-a-savedimportedrecorded-track)
