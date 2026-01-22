@@ -4,6 +4,7 @@
 - [Ideas](#ideas)
   - [Website update](#website-update)
   - [Run Organic Maps on Wear OS](#run-organic-maps-on-wear-os)
+  - [Improve OpenStreetMap Editor](#improve-openstreetmap-editor)
   - [Map styles for driving, hiking, cycling, public transport](#map-styles-for-driving-hiking-cycling-public-transport)
   - [Satellite imagery support (1) - Prepare imagery data](#satellite-imagery-support-1---prepare-imagery-data)
   - [Satellite imagery support (2) - Render satellite imagery layer](#satellite-imagery-support-2---render-satellite-imagery-layer)
@@ -73,6 +74,21 @@ Some users prefer to use their watches for navigation or to control the map when
 **References:**
 
 - https://github.com/organicmaps/organicmaps/issues/12030
+
+
+## Improve OpenStreetMap Editor
+
+There are [many open issues](https://github.com/organicmaps/organicmaps/issues?q=is%3Aissue%20state%3Aopen%20label%3AEditor) that can improve the OpenStreetMap.org quality and reduce the burden from volunteers.
+
+While the priority is on the most complex ones, any improvements are welcome!
+
+**Required Skills**: Android, or iOS, or C++
+
+**Mentors**: [@biodranik](https://github.com/biodranik/), [@vng](https://github.com/vng/), [@AndrewShkrob](https://github.com/AndrewShkrob/), [@kirylkaveryn](https://github.com/kirylkaveryn/)
+
+**References:**
+
+- https://github.com/organicmaps/organicmaps/issues?q=is%3Aissue%20state%3Aopen%20label%3AEditor
 
 
 ## Map styles for driving, hiking, cycling, public transport
