@@ -1,8 +1,8 @@
-
 - [Program](#program)
 - [Participating](#participating)
 - [Ideas](#ideas)
   - [Website update](#website-update)
+  - [Improve GTFS OSM public transport matcher](#improve-gtfs-osm-public-transport-matcher)
   - [Run Organic Maps on Wear OS](#run-organic-maps-on-wear-os)
   - [Improve OpenStreetMap Editor](#improve-openstreetmap-editor)
   - [Map styles for driving, hiking, cycling, public transport](#map-styles-for-driving-hiking-cycling-public-transport)
@@ -62,6 +62,27 @@ Estimation and complexity may vary.
 - https://github.com/organicmaps/website
 - https://www.getzola.org/
 - https://keats.github.io/tera/
+
+## Improve GTFS OSM public transport matcher
+
+Organic Maps is developing Public Transport static and live GTFS schedules in the app, intending to provide reliable Public Transport routing later. [GTFS OSM Matcher](https://github.com/organicmaps/gtfs-osm-matcher) is a web tool that helps to connect bus stops in OSM with bus stops in GTFS feeds, by adding missing stops, correcting existing stops, fixing IDs, etc.
+
+What's needed:
+- Better, simpler UX. Any ideas welcome!
+- Revise the list of supported regions, add the ability to view on a map, add real-time availability, add parts of the world (make regions hierarchical)
+- Add map search / stop search
+- Auto-complete in the tag editor
+- Add loading and displaying related notes from OSM
+- Mobile-friendly version (at least for viewing and basic reporting)
+
+**Required Skills**: TypeScript, HTML, CSS
+
+**Mentors**: [@kiselev-dv](https://github.com/kiselev-dv/)
+
+**References:**
+
+- https://github.com/organicmaps/gtfs-osm-matcher/
+
 
 ## Run Organic Maps on Wear OS
 
